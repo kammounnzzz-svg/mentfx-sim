@@ -1,0 +1,14 @@
+# price bars are downloaded on every run
+bars/
+# simulation output: only the files the dashboard and the run log need are kept in the repository
+out/*
+!out/dash.json
+!out/report.txt
+!out/run_meta.json
+!out/run_history.jsonl
+bt_out/
+# the journal workbook and anything derived from it stay on your machine (it is someone else's material)
+local/
+__pycache__/
+*.pyc
+*.tmp

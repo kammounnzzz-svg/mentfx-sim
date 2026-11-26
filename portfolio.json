@@ -1,0 +1,38 @@
+{
+  "name": "MentFx replication - prop portfolio (paper trading)",
+  "note": "The account list (firms, sizes, copies, rulebook numbers, fees) is taken from the owner's Fable Trading portfolio: 16 accounts at 9 firms, US$3.4M. Items that portfolio marks as estimated or unverified are carried over unverified. Every account copies the same signals and is judged by its own rulebook.",
+  "usdToAud": 1.445,
+  "defaults": {
+    "riskPct": {"evaluation": 0.5, "funded": 0.5},
+    "maxOpenRiskPct": 2.0
+  },
+  "accounts": [
+    {"id": "ftmo-200k", "firm": "FTMO", "program": "2-Step Swing", "initial": 200000, "copies": 2, "feeToUSD": 1.12,
+     "note": "Cap US$400K per trader; fee refunded with the first reward",
+     "config": {"fee": 1080.0, "phaseTargetsPct": [10.0, 5.0], "maxDailyLossPct": 5.0, "dailyLossBasis": "equity", "maxLossPct": 10.0, "maxLossBasis": "equity", "minTradingDays": 4, "rewardSplitPct": 80.0, "rewardWaitDays": 14}},
+    {"id": "brightfunded-200k", "firm": "BrightFunded", "program": "Classic 2-Step", "initial": 200000, "copies": 2, "feeToUSD": 1.12,
+     "note": "Cap US$400K; 10% static / 5% daily on the Classic plan; price to be verified",
+     "config": {"fee": 997.0, "phaseTargetsPct": [8.0, 5.0], "maxDailyLossPct": 5.0, "dailyLossBasis": "equity", "maxLossPct": 10.0, "maxLossBasis": "equity", "minTradingDays": 5, "rewardSplitPct": 80.0, "rewardWaitDays": 14}},
+    {"id": "fintokei-200k", "firm": "Fintokei", "program": "ProTrader Swing", "initial": 200000, "copies": 2, "feeToUSD": 1.0,
+     "note": "No stocks or crypto; daily loss on closed balance only; Australian acceptance unverified",
+     "config": {"fee": 1499.0, "phaseTargetsPct": [8.0, 6.0], "maxDailyLossPct": 5.0, "dailyLossBasis": "balance", "maxLossPct": 10.0, "maxLossBasis": "equity", "minTradingDays": 3, "rewardSplitPct": 80.0, "rewardWaitDays": 14, "excludeClasses": ["stock", "crypto"]}},
+    {"id": "fundingpips-100k", "firm": "FundingPips", "program": "2-Step Standard + Swing add-on", "initial": 100000, "copies": 3, "feeToUSD": 1.0,
+     "note": "Needs the Swing add-on to hold overnight; price estimated",
+     "config": {"fee": 450.0, "phaseTargetsPct": [8.0, 5.0], "maxDailyLossPct": 5.0, "dailyLossBasis": "equity", "maxLossPct": 10.0, "maxLossBasis": "equity", "minTradingDays": 0, "rewardSplitPct": 80.0, "rewardWaitDays": 14}},
+    {"id": "the5ers-100k", "firm": "The5ers", "program": "High Stakes", "initial": 100000, "copies": 1, "feeToUSD": 1.0,
+     "note": "No single stocks; 3 profitable days (>=0.5%) per phase; price estimated",
+     "config": {"fee": 575.0, "phaseTargetsPct": [10.0, 5.0], "maxDailyLossPct": 5.0, "dailyLossBasis": "equity", "maxLossPct": 10.0, "maxLossBasis": "equity", "minTradingDays": 3, "minProfitableDays": 3, "profitableDayPct": 0.5, "rewardSplitPct": 80.0, "rewardWaitDays": 14, "excludeClasses": ["stock"]}},
+    {"id": "cti-100k", "firm": "City Traders Imperium", "program": "2-Step", "initial": 100000, "copies": 2, "feeToUSD": 1.0,
+     "note": "No stocks; drawdown measured on balance; 3 profitable days; drawdown type unverified",
+     "config": {"fee": 549.0, "phaseTargetsPct": [10.0, 5.0], "maxDailyLossPct": 5.0, "dailyLossBasis": "balance", "maxLossPct": 10.0, "maxLossBasis": "balance", "minTradingDays": 3, "minProfitableDays": 3, "profitableDayPct": 0.5, "rewardSplitPct": 80.0, "rewardWaitDays": 7, "excludeClasses": ["stock"]}},
+    {"id": "fundednext-200k", "firm": "FundedNext", "program": "Stellar 2-Step", "initial": 200000, "copies": 1, "feeToUSD": 1.0,
+     "note": "One account; the firm restricts automated and identical trades across accounts",
+     "config": {"fee": 1050.0, "phaseTargetsPct": [8.0, 5.0], "maxDailyLossPct": 5.0, "dailyLossBasis": "equity", "maxLossPct": 10.0, "maxLossBasis": "equity", "minTradingDays": 5, "rewardSplitPct": 80.0, "rewardWaitDays": 21}},
+    {"id": "ftp-200k", "firm": "Funded Trading Plus", "program": "2-Step Classic", "initial": 200000, "copies": 2, "feeToUSD": 1.0,
+     "note": "7%+7% targets, 4% daily on balance, 8% static max loss, so risk runs at 0.8x; price estimated",
+     "config": {"fee": 549.0, "phaseTargetsPct": [7.0, 7.0], "maxDailyLossPct": 4.0, "dailyLossBasis": "balance", "maxLossPct": 8.0, "maxLossBasis": "equity", "minTradingDays": 0, "rewardSplitPct": 80.0, "rewardWaitDays": 10, "riskScale": 0.8, "dayGuardNoNewPct": -1.6, "dayGuardFlattenPct": -2.8}},
+    {"id": "lux-1m", "firm": "Lux Trading Firm", "program": "1-Step Classic", "initial": 1000000, "copies": 1, "feeToUSD": 1.0,
+     "note": "No daily limit, about 6% static max loss, about 15% target, so risk runs at 0.6x; no stocks or crypto; thin reputation evidence",
+     "config": {"fee": 999.0, "phaseTargetsPct": [15.0], "maxDailyLossPct": null, "maxLossPct": 6.0, "maxLossBasis": "equity", "minTradingDays": 0, "rewardSplitPct": 80.0, "rewardWaitDays": 14, "riskScale": 0.6, "excludeClasses": ["stock", "crypto"]}}
+  ]
+}

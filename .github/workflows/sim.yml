@@ -1,0 +1,62 @@
+name: mentfx paper simulation
+
+# Runs the simulation on a fixed schedule: download prices, process every bar that finished since the last run for the
+# 16 paper prop accounts and the paper copy of his own account, export the dashboard data, and commit the new state
+# back to this repository. Paper trading only: no broker, no real orders, no money.
+on:
+  schedule:
+    # every 2 hours at :17 UTC; the :47 line is a second chance in the same window because GitHub sometimes delays or
+    # drops a scheduled run (it does nothing when the :17 run already happened)
+    - cron: "17 */2 * * *"
+    - cron: "47 */2 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mentfx-sim-run
+  cancel-in-progress: false
+
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run the simulation (download prices, process new bars, export)
+        env:
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python3 tools/gh_run.py
+
+      - name: Commit the new state and the dashboard data
+        if: always()
+        run: |
+          git config user.name "mentfx-sim bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state out
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git commit -m "sim run $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "push failed (attempt $attempt), rebasing on the remote and retrying"
+            git pull --rebase --autostash || true
+            sleep 10
+          done
+          echo "could not push after 3 attempts" >&2
+          exit 1

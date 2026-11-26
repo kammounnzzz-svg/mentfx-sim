@@ -1,0 +1,48 @@
+{
+ "name": "His own account, journal settings (paper)",
+ "usdToAud": 1.445,
+ "accounts": [
+  {
+   "id": "own-1m",
+   "firm": "His own account",
+   "program": "journal settings: $1M, 0.5% risk per trade",
+   "initial": 1000000,
+   "note": "Balance and risk from the journal's Analysis sheet ($1,000,000 at 0.5%). No evaluation, fees, rewards or firm loss limits.",
+   "config": {
+    "phaseTargetsPct": [],
+    "phaseLabel": "Own account",
+    "fee": 0.0,
+    "rewards": false,
+    "maxDailyLossPct": null,
+    "maxLossPct": null,
+    "minTradingDays": 0,
+    "riskPct": {
+     "evaluation": 0.5,
+     "funded": 0.5
+    },
+    "maxOpenRiskPct": 100.0,
+    "dayGuardNoNewPct": -100.0,
+    "dayGuardFlattenPct": -100.0,
+    "dayResetTz": "America/New_York",
+    "maxLeverage": {
+     "stock": 2.0,
+     "crypto": 1.0,
+     "fx": 30.0,
+     "metal": 10.0,
+     "index": 10.0,
+     "energy": 10.0,
+     "soft": 5.0
+    },
+    "financing": {
+     "stock": 0.0,
+     "index": 0.0,
+     "metal": 0.0,
+     "energy": 0.0,
+     "soft": 0.0,
+     "crypto": 0.0,
+     "fx": 0.0
+    }
+   }
+  }
+ ]
+}

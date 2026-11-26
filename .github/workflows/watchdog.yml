@@ -1,0 +1,60 @@
+name: mentfx watchdog (starts a missed run)
+
+# GitHub starts scheduled workflows late and sometimes not at all. Once an hour this workflow reads when the simulation
+# last started (out/run_meta.json) and, when it is 2 hours 45 minutes or more ago and nothing is queued or running,
+# starts the simulation - the same thing the "Run workflow" button on the Actions page does. It runs no simulation
+# code, commits nothing and changes nothing in the repository. A duplicate run is harmless: it finds nothing new.
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  actions: write     # to start the simulation workflow; nothing else is written
+  contents: read
+
+concurrency:
+  group: mentfx-sim-watchdog
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      - name: Start the simulation if it is overdue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set +e     # this step must never fail: when anything is unclear it starts nothing and says why
+          python3 - <<'PY'
+          import datetime as dt, json, os, subprocess
+          repo = os.environ["REPO"]
+          try:
+              meta = json.load(open("out/run_meta.json"))
+              last = dt.datetime.strptime(meta["startedAt"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+          except Exception as e:
+              print("no readable out/run_meta.json (%s); starting nothing" % e)
+              raise SystemExit(0)
+          age_h = (dt.datetime.now(dt.timezone.utc) - last).total_seconds() / 3600.0
+          print("last simulation run started %s, %.2f hours ago" % (meta["startedAt"], age_h))
+          if age_h < 2.75:
+              print("not overdue; nothing to do")
+              raise SystemExit(0)
+          busy = subprocess.run(["gh", "run", "list", "-R", repo, "--workflow", "sim.yml", "--limit", "5", "--json", "status"],
+                                capture_output=True, text=True)
+          if busy.returncode != 0:
+              print("could not list runs (%s); starting nothing" % busy.stderr.strip()[:200])
+              raise SystemExit(0)
+          if any(r.get("status") in ("queued", "in_progress", "waiting", "requested", "pending") for r in json.loads(busy.stdout or "[]")):
+              print("a simulation run is already queued or running; nothing to do")
+              raise SystemExit(0)
+          go = subprocess.run(["gh", "workflow", "run", "sim.yml", "-R", repo, "--ref", "main"], capture_output=True, text=True)
+          print("started the simulation" if go.returncode == 0 else "start failed: %s" % go.stderr.strip()[:300])
+          PY
