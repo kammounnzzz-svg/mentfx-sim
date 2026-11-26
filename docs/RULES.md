@@ -1,7 +1,8 @@
 # The rule set (reconstruction v1)
 
-Fixed before the prop-universe test and not changed since. Every number below is a parameter in
-`mentfx_sim/strategy.py` (`DEFAULTS`) or `mentfx_sim/engine.py` (`PORTFOLIO_RULES`).
+Fixed before the prop-universe test and not changed since for the prop book. His own account adds desk limits (4c,
+26 Nov 2026) and an earlier breakeven (4d, 27 Nov 2026). Every number below is a parameter in `mentfx_sim/strategy.py`
+(`DEFAULTS`) or `mentfx_sim/engine.py` (`PORTFOLIO_RULES`, `OWN_RULES`, `OWN_PARAMS`).
 
 ## Timeframes
 
