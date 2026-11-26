@@ -18,13 +18,14 @@ def main(bars, which="prop"):
     root = os.path.join(os.path.dirname(__file__), "..")
     man = json.load(open(os.path.join(root, "own_account.json" if which == "own" else "portfolio.json")))
     rules = engine.OWN_RULES if which == "own" else None
+    params = engine.OWN_PARAMS if which == "own" else None
     # cuts: before a Monday open, Saturday 9:00 New York, mid-session on a Tuesday (after that day's watchlist is
     # drawn up), Friday evening, and a Monday evening
     start, cuts = ts("2025-01-01"), [ts("2025-02-17") + 5 * 3600 + 1234, ts("2025-03-29") + 13 * 3600, ts("2025-04-15") + 14 * 3600 + 300,
                                      ts("2025-05-02") + 21 * 3600 + 77, ts("2025-07-01")]
-    a = engine.new_state(man, start, rules=rules)
+    a = engine.new_state(man, start, params=params, rules=rules)
     ea = engine.Engine(a, bars, cuts[-1]); ea.process(); ea.screener()
-    b = engine.new_state(man, start, rules=rules)
+    b = engine.new_state(man, start, params=params, rules=rules)
     for c in cuts:
         b = json.loads(json.dumps(b))          # exactly what a saved-and-reloaded state file would be
         eb = engine.Engine(b, bars, c); eb.process(); eb.screener()    # a live run also draws up the screener

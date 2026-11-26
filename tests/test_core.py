@@ -319,6 +319,23 @@ class OwnAccount(unittest.TestCase):
         self.assertEqual(acc["st"]["payouts"], 0.0)
         self.assertEqual(acc["st"]["balance"], 1500000.0)
 
+    def test_breakeven_setting_per_book(self):
+        # his account moves the stop to breakeven at +0.3R (calibrated to his journal); the prop book keeps +1R
+        import json, os
+        from mentfx_sim import engine, __main__ as cli
+        root = os.path.join(os.path.dirname(__file__), "..")
+        own = cli._new_own(os.path.join(root, "own_account.json"), 1_700_000_000)
+        self.assertAlmostEqual(own["params"]["be_at_r"], 0.3)
+        self.assertEqual(own["params"]["partial_frac"], strategy.DEFAULTS["partial_frac"])
+        prop = engine.new_state(json.load(open(os.path.join(root, "portfolio.json"))), 1_700_000_000)
+        self.assertAlmostEqual(prop["params"]["be_at_r"], 1.0)
+        # a trade that reaches +0.5R and falls back: breakeven on his account, a full loss with the prop book's +1R
+        bars = [bar(0, 100, 100.5, 99.8, 100.2), bar(3600, 100.2, 100.5, 100.1, 100.4), bar(7200, 100.4, 100.45, 98.5, 98.7)]
+        mgr = TestManage()
+        self.assertEqual(mgr.mk(bars, p=engine.OWN_PARAMS).exit_why, "breakeven")
+        self.assertAlmostEqual(mgr.mk(bars, p=engine.OWN_PARAMS).banked_r, 0.0)
+        self.assertAlmostEqual(mgr.mk(bars).banked_r, -1.0)
+
     def test_universe(self):
         from mentfx_sim import engine, instruments
         own = engine.universe_instruments("own")

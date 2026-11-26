@@ -75,7 +75,7 @@ def cmd_fetch(a):
 
 def _new_own(path, start):
     man = json.load(open(path))
-    own = engine.new_state(man, start, rules=engine.OWN_RULES)
+    own = engine.new_state(man, start, params=engine.OWN_PARAMS, rules=engine.OWN_RULES)
     own["usdToAud"] = man.get("usdToAud", 1.445)
     return own
 
@@ -160,6 +160,7 @@ def cmd_backtest(a):
         portfolio.KEEP_CLOSED = 10 ** 9
     if rules.get("universe") == "own":
         rules = dict(engine.OWN_RULES, **rules)
+        over = dict(engine.OWN_PARAMS, **over)     # his account's settings unless --params says otherwise
     st = engine.new_state(man, _ts(a.start), params=over, rules=rules)
     st["usdToAud"] = man.get("usdToAud", 1.445)
     now = _ts(a.end) if a.end else int(time.time())

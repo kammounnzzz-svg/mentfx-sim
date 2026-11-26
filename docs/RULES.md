@@ -46,7 +46,7 @@ Shorts are the mirror image.
 
 ## 3. Management
 
-- at +1R the stop moves to the entry price;
+- at +1R the stop moves to the entry price (his own account: at +0.3R, see 4d);
 - at +3R half the position is closed;
 - the rest is closed at the next bar's open after a daily close on the wrong side of the daily EMA10, but only once the
   trade has reached +2R; before that the stop does the work;
@@ -84,8 +84,29 @@ York session and crypto into the evening and at weekends. His account therefore 
 - **Desk hours.** Entries from 9:30am to 11pm New York time; at weekends only crypto.
 - **Budget.** At most 2 new trades a New York day and 3 a week (Monday to Sunday).
 
-Entry and exit rules are unchanged. The prop book does not use these limits: it is an automated copier that takes every
+Entry rules are unchanged (for the exits see 4d). The prop book does not use these limits: it is an automated copier that takes every
 signal on its 37 markets (the limits were fitted to his markets and tested worse on that list).
+
+## 4d. Breakeven at +0.3R on his own account (from 27 Nov 2026)
+
+His journal has far more breakevens than a +1R breakeven gives: 38.4% of his 331 trades end between -0.1R and +0.5R,
+and only 26% lose the full 1R. With the stop moved to the entry price at +1R, his account (desk limits on, Feb 2024 to
+Nov 2026) had 18.3% breakevens and 53% full losses. Of the management settings tested on it (breakeven at +0.3, +0.5,
++0.75 and +1R; half off at 3R, the workbook's 3R / 5R / 10R ladder, or the whole trade trailing; a "not working"
+scratch exit), breakeven at +0.3R with the rest unchanged is closest to his win / breakeven / loss rates:
+
+| His account, Feb 2024 to Nov 2026 | Win / breakeven / loss | Full -1R | Median win | Average | Equity |
+| --- | --- | --- | --- | --- | --- |
+| His journal (331 trades) | 23.9 / 38.4 / 37.8% | 26% | 5.3R | +1.24R | |
+| Breakeven at +1R (until 27 Nov) | 21.5 / 18.3 / 60.2% | 53% | 2.1R | +0.27R | $1.49M |
+| **Breakeven at +0.3R (live)** | **17.0 / 30.3 / 52.7%** | **37%** | **2.1R** | **+0.23R** | **$1.42M** |
+| Breakeven at +0.3R, no partial (whole trade trails) | 9.3 / 35.2 / 55.5% | 38% | 7.1R | +0.45R | $1.86M |
+
+The +0.3R is a fit to his outcome profile, not a rule from his material (his public template says +1R; his notes and
+the breakeven rate suggest he usually moved the stop earlier). It costs a little per trade, well inside the noise
+(Jul 2025 to Nov 2026: +0.01R against +0.06R, standard error about 0.13R). The prop book keeps +1R: there the same
+change cut the 2025-26 net cash from +$94k to -$13k. The setting lives in `engine.OWN_PARAMS` and in the state file's
+`own.params`; a backtest with `--rules '{"universe": "own"}'` uses it unless `--params` overrides it.
 
 ## 5. The accounts
 

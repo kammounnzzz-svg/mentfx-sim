@@ -11,7 +11,8 @@
 - A second book, his own account: the same rules on every market of his journal that still has prices (171), at the
   journal's own settings ($1M, 0.5% risk, no prop rules), so the rules can be judged on his terms too. It trades like
   one person at a desk: a 3-market watchlist each New York morning (scored by a model fitted to the markets he picked),
-  entries 9:30am to 11pm New York, at most 2 new trades a day and 3 a week (`mentfx_sim/attention.py`).
+  entries 9:30am to 11pm New York, at most 2 new trades a day and 3 a week (`mentfx_sim/attention.py`). Its stop moves to
+  breakeven at +0.3R instead of +1R, which is closest to his journal's win / breakeven / loss rates (docs/RULES.md, 4d).
 - One code path for backtest and live: a live run processes the bars that finished since the last run, so it is the next
   page of the same backtest. Standard-library Python 3.9+, no dependencies.
 

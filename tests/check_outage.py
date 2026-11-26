@@ -11,7 +11,7 @@ def ts(s): return int(dt.datetime.strptime(s, "%Y-%m-%d").replace(tzinfo=dt.time
 def main(bars, which="prop"):
     man = json.load(open(os.path.join(os.path.dirname(__file__), "..", "own_account.json" if which == "own" else "portfolio.json")))
     start, t1, t2, t3 = ts("2025-01-01"), ts("2025-03-10") + 7 * 3600, ts("2025-03-21") + 15 * 3600, ts("2025-05-01")
-    st = engine.new_state(man, start, rules=engine.OWN_RULES if which == "own" else None)
+    st = engine.new_state(man, start, params=engine.OWN_PARAMS if which == "own" else None, rules=engine.OWN_RULES if which == "own" else None)
     by_sym = instruments.OWN_BY_SYM if which == "own" else instruments.BY_SYM
     engine.Engine(st, bars, t1).process()
     st = json.loads(json.dumps(st))

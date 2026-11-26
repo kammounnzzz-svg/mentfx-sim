@@ -31,6 +31,14 @@ OWN_RULES = {
     "attention": dict(attention.DEFAULTS),   # morning watchlist, desk hours, daily / weekly trade budget (attention.py)
 }
 
+# strategy settings for his own account that differ from the defaults (strategy.DEFAULTS, which the prop book uses).
+# Breakeven at +0.3R instead of +1R: calibrated to his journal's outcome profile (27 Nov 2026). Over Feb 2024 - Nov 2026
+# the desk-limited account goes from win / breakeven / loss 21.5 / 18.3 / 60.2% and 53% full -1R losses to
+# 17.0 / 30.3 / 52.7% and 37% (his 331 trades: 23.9 / 38.4 / 37.8% and 26%), the closest of the management settings
+# tested; +0.23R a trade against +0.27R, a difference well inside the noise. On the prop book the same change cut the
+# 2025-26 net cash from +$94k to -$13k, so the prop book keeps +1R (the workbook's ICI template).
+OWN_PARAMS = {"be_at_r": 0.3}
+
 
 def universe_instruments(name):
     """The instruments a universe trades, in list order."""
