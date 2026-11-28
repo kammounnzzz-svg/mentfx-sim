@@ -4,3 +4,4 @@
 {"startedAt": "2026-11-27T13:55:09Z", "finishedAt": "2026-11-27T13:55:51Z", "ok": true, "stage": "simulation done", "error": "", "asOf": "2026-11-27T12:00:00Z", "runs": 6, "newEvents": 0, "trigger": "schedule"}
 {"startedAt": "2026-11-27T22:17:35Z", "finishedAt": "2026-11-27T22:18:28Z", "ok": true, "stage": "simulation done", "error": "", "asOf": "2026-11-27T22:00:00Z", "runs": 7, "newEvents": 0, "trigger": "workflow_dispatch"}
 {"startedAt": "2026-11-28T04:10:28Z", "finishedAt": "2026-11-28T04:11:11Z", "ok": true, "stage": "simulation done", "error": "", "asOf": "2026-11-28T04:00:00Z", "runs": 8, "newEvents": 2, "trigger": "workflow_dispatch"}
+{"startedAt": "2026-11-28T07:35:14Z", "finishedAt": "2026-11-28T07:36:04Z", "ok": true, "stage": "simulation done", "error": "", "asOf": "2026-11-28T06:00:00Z", "runs": 9, "newEvents": 1, "trigger": "workflow_dispatch", "rulesets": {"prop": "public v1", "own": "data v3"}}

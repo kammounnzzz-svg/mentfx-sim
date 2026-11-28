@@ -1,20 +1,24 @@
 {
- "startedAt": "2026-11-28T04:10:28Z",
- "finishedAt": "2026-11-28T04:11:11Z",
+ "startedAt": "2026-11-28T07:35:14Z",
+ "finishedAt": "2026-11-28T07:36:04Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
  "trigger": "workflow_dispatch",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/46106275695",
- "ranAt": "2026-11-28T04:11:07Z",
- "asOf": "2026-11-28T04:00:00Z",
- "stateSha256": "2bae24d85cef8669cde7c14ddb03a49c9493c60b48e2edfb6bab14e189d401cc",
- "runs": 8,
- "bars": 48,
- "newEvents": 2,
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/46121880777",
+ "ranAt": "2026-11-28T07:36:01Z",
+ "asOf": "2026-11-28T06:00:00Z",
+ "stateSha256": "d9aed82368267a67200e909bbad346d91dab0448af40b98e59992ce9efac0bc2",
+ "runs": 9,
+ "bars": 16,
+ "newEvents": 1,
  "fetchFailures": [],
  "missing": [],
- "runId": "20261128T041107Z",
- "report": "Paper portfolio as of 2026-11-28 04:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$4,262; 0 failed attempts.\nSince the last run: 2 entries, 0 exits. Sell ADAUSD at 0.14779, stop 0.15018 (1.09 ATR, 1.62% of price), RS 20% | Sell XLMUSD at 0.125783, stop 0.127653 (1.10 ATR, 1.49% of price), RS 40%\nRule set so far: no closed trades yet; 2 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $999,872 (-0.01%), 0 open, 1 closed, average -0.03R after costs.\nHis watchlist for 2026-11-27: OKTA, SPOT, FROG (trades used today 1 of 2, this week 1 of 3).\nScreener: 2 long-bias and 12 short-bias markets of 37; armed now: DOTUSD (sell stop at 0.6584), SOLUSD (sell stop at 71.19), AVAXUSD (sell stop at 6.563)."
+ "rulesets": {
+  "prop": "public v1",
+  "own": "data v3"
+ },
+ "runId": "20261128T073601Z",
+ "report": "Paper portfolio as of 2026-11-28 06:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $14,552; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: no closed trades yet; 2 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $999,872 (-0.01%), 0 open, 1 closed, average -0.03R after costs.\nHis watchlist for 2026-11-27: OKTA, SPOT, FROG (trades used today 1 of 2, this week 1 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 2 long-bias and 13 short-bias markets of 37; armed now: SOLUSD (sell stop at 70.97), ETHUSD (sell stop at 1647.68)."
 }
