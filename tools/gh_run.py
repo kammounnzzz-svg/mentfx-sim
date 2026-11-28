@@ -69,7 +69,7 @@ def main():
             eng = json.load(open(META))          # written by the cycle's export step
         except Exception:
             eng = {}
-        for k in ("ranAt", "asOf", "stateSha256", "runs", "bars", "newEvents", "fetchFailures", "missing"):
+        for k in ("ranAt", "asOf", "stateSha256", "runs", "bars", "newEvents", "fetchFailures", "missing", "rulesets"):
             if k in eng:
                 meta[k] = eng[k]
         meta["runId"] = lines.get("RUNID", "")
@@ -80,11 +80,18 @@ def main():
     else:
         meta["report"] = ""
         meta["lastGoodRun"] = prev.get("startedAt") if prev.get("ok") else prev.get("lastGoodRun")
+    if not meta.get("rulesets"):
+        # a failed run changed nothing: the rule sets are the ones the unchanged state names
+        try:
+            st = json.load(open(os.path.join(ROOT, "state", "state.json")))
+            meta["rulesets"] = {"prop": st.get("ruleset"), "own": (st.get("own") or {}).get("ruleset")}
+        except Exception:
+            meta["rulesets"] = None
     json.dump(meta, open(META, "w"), indent=1)
     hist = []
     if os.path.exists(HIST):
         hist = [ln for ln in open(HIST).read().splitlines() if ln.strip()]
-    row = {k: meta.get(k) for k in ("startedAt", "finishedAt", "ok", "stage", "error", "asOf", "runs", "newEvents", "trigger")}
+    row = {k: meta.get(k) for k in ("startedAt", "finishedAt", "ok", "stage", "error", "asOf", "runs", "newEvents", "trigger", "rulesets")}
     hist.append(json.dumps(row))
     open(HIST, "w").write("\n".join(hist[-KEEP_HISTORY:]) + "\n")
     print("RUN_META " + json.dumps({k: meta.get(k) for k in ("startedAt", "ok", "stage", "error", "asOf", "runs")}))

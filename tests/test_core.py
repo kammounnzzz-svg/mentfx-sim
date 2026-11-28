@@ -336,6 +336,28 @@ class OwnAccount(unittest.TestCase):
         self.assertAlmostEqual(mgr.mk(bars, p=engine.OWN_PARAMS).banked_r, 0.0)
         self.assertAlmostEqual(mgr.mk(bars).banked_r, -1.0)
 
+    def test_ruleset_labels(self):
+        # every state names its rule set by source, and a state from before the labels gets its history filled in once
+        import json, os
+        from mentfx_sim import engine, __main__ as cli
+        root = os.path.join(os.path.dirname(__file__), "..")
+        with open(os.path.join(root, "portfolio.json")) as f:
+            prop = engine.new_state(json.load(f), 1_700_000_000)
+        self.assertEqual(prop["ruleset"], "public v1")
+        own = cli._new_own(os.path.join(root, "own_account.json"), 1_700_000_000)
+        self.assertEqual(own["ruleset"], engine.RULESET_OWN)
+        old = dict(own); old.pop("ruleset"); old.pop("rulesetLog"); old["runs"] = 7
+        self.assertEqual(engine.label_rulesets(old, "own"), engine.RULESET_OWN)
+        self.assertEqual([x["ruleset"] for x in old["rulesetLog"]], ["data v1", "data v2"])
+        n = len(old["rulesetLog"])
+        engine.label_rulesets(old, "own")
+        self.assertEqual(len(old["rulesetLog"]), n)          # labelling again changes nothing
+        fresh = dict(prop); fresh.pop("ruleset"); fresh.pop("rulesetLog")
+        engine.label_rulesets(fresh, "prop")
+        # a state that never ran has no history to fill in: its log starts with the run about to happen
+        self.assertEqual([(x["ruleset"], x["note"]) for x in fresh["rulesetLog"]], [("public v1", "first run on it: run 1")])
+        self.assertEqual(fresh["ruleset"], "public v1")
+
     def test_universe(self):
         from mentfx_sim import engine, instruments
         own = engine.universe_instruments("own")

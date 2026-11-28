@@ -75,7 +75,7 @@ def cmd_fetch(a):
 
 def _new_own(path, start):
     man = json.load(open(path))
-    own = engine.new_state(man, start, params=engine.OWN_PARAMS, rules=engine.OWN_RULES)
+    own = engine.new_state(man, start, params=engine.OWN_PARAMS, rules=engine.OWN_RULES, ruleset=engine.RULESET_OWN)
     own["usdToAud"] = man.get("usdToAud", 1.445)
     return own
 
@@ -108,6 +108,9 @@ def cmd_add_own(a):
 def cmd_run(a):
     st = json.load(open(a.state))
     now = _ts(a.now) if a.now else int(time.time())
+    engine.label_rulesets(st, "prop")
+    if st.get("own"):
+        engine.label_rulesets(st["own"], "own")
     eng = engine.Engine(st, a.bars, now, log=print)
     expected = len(_universe_symbols(st["rules"].get("universe", "journal"))) - len(instruments.BENCHMARKS)
     if len(eng.sd) < 0.6 * expected:
@@ -143,7 +146,8 @@ def cmd_run(a):
         import hashlib
         meta = {"ok": True, "asOf": report.iso(st["asOf"]), "ranAt": report.iso(now), "bars": res["bars"], "steps": res["steps"], "newEvents": len(res["events"]),
                 "instruments": len(eng.sd), "missing": eng.missing, "fetchFailures": sorted(fails.keys()),
-                "stateSha256": hashlib.sha256(open(a.state, "rb").read()).hexdigest(), "runs": st["runs"]}
+                "stateSha256": hashlib.sha256(open(a.state, "rb").read()).hexdigest(), "runs": st["runs"],
+                "rulesets": {"prop": st.get("ruleset"), "own": st["own"].get("ruleset") if st.get("own") else None}}
         with open(os.path.join(a.out, "run_meta.json"), "w") as f:
             json.dump(meta, f, indent=1)
         print("----- report -----"); print(txt)
@@ -161,7 +165,8 @@ def cmd_backtest(a):
     if rules.get("universe") == "own":
         rules = dict(engine.OWN_RULES, **rules)
         over = dict(engine.OWN_PARAMS, **over)     # his account's settings unless --params says otherwise
-    st = engine.new_state(man, _ts(a.start), params=over, rules=rules)
+    st = engine.new_state(man, _ts(a.start), params=over, rules=rules,
+                          ruleset=a.ruleset or (engine.RULESET_OWN if rules.get("universe") == "own" else engine.RULESET_PROP))
     st["usdToAud"] = man.get("usdToAud", 1.445)
     now = _ts(a.end) if a.end else int(time.time())
     t0 = time.time()
@@ -237,7 +242,7 @@ def main(argv=None):
     s = sub.add_parser("init"); s.add_argument("--state", required=True); s.add_argument("--manifest", required=True); s.add_argument("--start"); s.add_argument("--params"); s.add_argument("--rules"); s.add_argument("--own-manifest")
     s = sub.add_parser("add-own"); s.add_argument("--state", required=True); s.add_argument("--manifest", required=True); s.add_argument("--start")
     s = sub.add_parser("run"); s.add_argument("--state", required=True); s.add_argument("--bars", required=True); s.add_argument("--out"); s.add_argument("--now")
-    s = sub.add_parser("backtest"); s.add_argument("--bars", required=True); s.add_argument("--manifest", required=True); s.add_argument("--start", required=True); s.add_argument("--end"); s.add_argument("--out"); s.add_argument("--state"); s.add_argument("--params"); s.add_argument("--rules"); s.add_argument("--full-ledger", action="store_true")
+    s = sub.add_parser("backtest"); s.add_argument("--bars", required=True); s.add_argument("--manifest", required=True); s.add_argument("--start", required=True); s.add_argument("--end"); s.add_argument("--out"); s.add_argument("--state"); s.add_argument("--params"); s.add_argument("--rules"); s.add_argument("--full-ledger", action="store_true"); s.add_argument("--ruleset")
     s = sub.add_parser("cycle"); s.add_argument("--state", required=True); s.add_argument("--bars", required=True); s.add_argument("--out", required=True)
     s = sub.add_parser("export"); s.add_argument("--state", required=True); s.add_argument("--out", required=True)
     s = sub.add_parser("status"); s.add_argument("--state", required=True)

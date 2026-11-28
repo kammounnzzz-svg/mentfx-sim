@@ -84,6 +84,7 @@ python3 tools/fit_watchlist.py local/journal.csv bars --now 2026-11-26   # refit
 | `portfolio.json` | the 16 accounts and each firm's rules |
 | `own_account.json` | his own account: $1M, 0.5% risk, no prop rules |
 | `docs/RULES.md` | the rule set in words |
+| `docs/RULESETS.md` | rule-set labels by source (public v1, data v1, data v2) and which one each run used |
 | `state/state.json` | the live state: accounts, open trades, history (written by the workflow) |
 | `tools/gh_run.py` | one workflow run: the cycle plus `out/run_meta.json` and the run history |
 

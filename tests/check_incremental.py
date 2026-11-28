@@ -23,9 +23,9 @@ def main(bars, which="prop"):
     # drawn up), Friday evening, and a Monday evening
     start, cuts = ts("2025-01-01"), [ts("2025-02-17") + 5 * 3600 + 1234, ts("2025-03-29") + 13 * 3600, ts("2025-04-15") + 14 * 3600 + 300,
                                      ts("2025-05-02") + 21 * 3600 + 77, ts("2025-07-01")]
-    a = engine.new_state(man, start, params=params, rules=rules)
+    a = engine.new_state(man, start, params=params, rules=rules, ruleset=engine.RULESET_OWN if which == "own" else None)
     ea = engine.Engine(a, bars, cuts[-1]); ea.process(); ea.screener()
-    b = engine.new_state(man, start, params=params, rules=rules)
+    b = engine.new_state(man, start, params=params, rules=rules, ruleset=engine.RULESET_OWN if which == "own" else None)
     for c in cuts:
         b = json.loads(json.dumps(b))          # exactly what a saved-and-reloaded state file would be
         eb = engine.Engine(b, bars, c); eb.process(); eb.screener()    # a live run also draws up the screener

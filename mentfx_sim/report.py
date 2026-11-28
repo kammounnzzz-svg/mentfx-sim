@@ -124,10 +124,17 @@ def build(state, run_events=None, fetch_fails=None, missing=None):
            "runEvents": [{"at": e["at"], "kind": e["kind"], "text": e["text"]} for e in (run_events or [])][-150:],
            "ownSummary": [], "ownStats": [], "ownPositions": [], "ownTrades": [], "ownScreener": [], "ownEquity": [], "ownByClass": [],
            "meta": [{"asOf": iso(state["asOf"]), "runs": state.get("runs", 0), "fetchFailures": ", ".join(sorted((fetch_fails or {}).keys())) or "none",
-                     "missingInstruments": ", ".join(missing or []) or "none", "engine": "mentfx_sim reconstruction v1"}]}
+                     "missingInstruments": ", ".join(missing or []) or "none", "engine": "mentfx_sim reconstruction v1",
+                     "rulesetProp": state.get("ruleset"), "rulesetOwn": (state.get("own") or {}).get("ruleset"),
+                     "rulesets": rulesets_text(state)}]}
     if state.get("own"):
         sim.update(build_own(state["own"]))
     return sim
+
+
+def rulesets_text(state):
+    own = (state.get("own") or {}).get("ruleset")
+    return "prop book %s" % (state.get("ruleset") or "unlabelled") + ("; his account %s" % own if own else "")
 
 
 def usd(v):
@@ -166,6 +173,7 @@ def text_report(sim, state):
             lines.append("His watchlist for %s: %s (%s)." % (o["watchDay"], o["watchlist"], o["watchUsed"].split("; ", 1)[1]))
     armed = [r for r in sim["screener"] if r["status"].startswith("armed")]
     longs = sum(1 for r in sim["screener"] if r["bias"] == "long"); shorts = sum(1 for r in sim["screener"] if r["bias"] == "short")
+    lines.append("Rule sets this run: %s." % rulesets_text(state))
     lines.append("Screener: %d long-bias and %d short-bias markets of %d; armed now: %s." % (longs, shorts, len(sim["screener"]),
                  ", ".join("%s (%s)" % (r["sym"], r["status"].replace("armed: ", "")) for r in armed[:5]) or "none"))
     m = sim["meta"][0]

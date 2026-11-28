@@ -39,6 +39,44 @@ OWN_RULES = {
 # 2025-26 net cash from +$94k to -$13k, so the prop book keeps +1R (the workbook's ICI template).
 OWN_PARAMS = {"be_at_r": 0.3}
 
+# Rule sets are labelled by where their rules come from, and every run records which one each book used
+# (docs/RULESETS.md has the definitions and the history; out/run_meta.json and out/run_history.jsonl the per-run log).
+#   public v1  his public material: the website's EVC, the free workbook's impulse-correction-impulse template, the free
+#              Structure indicator and screener cheatsheet (docs/RULES.md sections 1-4)
+#   data v1    public v1 + desk limits fitted to his journal (RULES 4c), his own account from 26 Nov 2026
+#   data v2    data v1 + breakeven at +0.3R fitted to his journal (RULES 4d), his own account from 27 Nov 2026
+RULESET_PROP = "public v1"
+RULESET_OWN = "data v2"
+# what each book used before its state carried a label (filled in once, by label_rulesets)
+DATA_V2_FROM = "2026-11-26T20:41:24Z"     # commit 3617a30, breakeven at +0.3R; run 4 was the first run on it
+
+
+def _iso(ts):
+    return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(ts))
+
+
+def _backfill(state, book):
+    if book == "prop":
+        return [{"from": _iso(state["startTs"]), "ruleset": "public v1", "note": "since the prop book started"}]
+    return [{"from": _iso(state["startTs"]), "ruleset": "data v1",
+             "note": "desk limits from the start (the account was restarted with them before it had traded)"},
+            {"from": DATA_V2_FROM, "ruleset": "data v2", "note": "breakeven at +0.3R (commit 3617a30); first run on it: run 4"}]
+
+
+def label_rulesets(state, book):
+    """Make sure a state names its rule set and keeps a log of changes. Returns the label."""
+    want = RULESET_OWN if book == "own" else RULESET_PROP
+    if "rulesetLog" not in state:
+        state["rulesetLog"] = _backfill(state, book) if state.get("runs", 0) > 0 else []
+    cur = state.get("ruleset")
+    if cur != want:
+        state["ruleset"] = want
+        log = state["rulesetLog"]
+        if not log or log[-1]["ruleset"] != want:
+            log.append({"from": _iso(state.get("asOf", time.time())), "ruleset": want,
+                        "note": "first run on it: run %d" % (state.get("runs", 0) + 1)})
+    return want
+
 
 def universe_instruments(name):
     """The instruments a universe trades, in list order."""
@@ -72,7 +110,7 @@ def iso(ts):
     return dt.datetime.fromtimestamp(ts, UTC).strftime("%Y-%m-%dT%H:%M:%SZ") if ts else None
 
 
-def new_state(manifest, start_ts, params=None, rules=None):
+def new_state(manifest, start_ts, params=None, rules=None, ruleset=None):
     accounts = portfolio.expand_manifest(manifest)
     for a in accounts:
         a["st"] = portfolio.new_state(a, start_ts)
@@ -83,7 +121,8 @@ def new_state(manifest, start_ts, params=None, rules=None):
     return {"version": STATE_VERSION, "name": manifest.get("name", "mentfx prop sim"), "createdTs": start_ts, "startTs": start_ts, "asOf": start_ts,
             "params": strategy.params(**(params or {})), "rules": dict(PORTFOLIO_RULES, **(rules or {})),
             "cursor": {}, "symState": {}, "seq": 0, "open": {}, "closed": [], "signalsSeen": 0, "signalsSkipped": {},
-            "accounts": accounts, "screener": [], "runs": 0, "lastDataTs": {}}
+            "accounts": accounts, "screener": [], "runs": 0, "lastDataTs": {},
+            "ruleset": ruleset or RULESET_PROP, "rulesetLog": [{"from": _iso(start_ts), "ruleset": ruleset or RULESET_PROP, "note": "state created"}]}
 
 
 class Engine(object):
