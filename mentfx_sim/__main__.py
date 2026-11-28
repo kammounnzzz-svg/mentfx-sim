@@ -110,7 +110,7 @@ def cmd_run(a):
     now = _ts(a.now) if a.now else int(time.time())
     engine.label_rulesets(st, "prop")
     if st.get("own"):
-        engine.label_rulesets(st["own"], "own")
+        engine.label_rulesets(st["own"], "own", run_no=st.get("runs", 0) + 1)
     eng = engine.Engine(st, a.bars, now, log=print)
     expected = len(_universe_symbols(st["rules"].get("universe", "journal"))) - len(instruments.BENCHMARKS)
     if len(eng.sd) < 0.6 * expected:

@@ -1,7 +1,8 @@
 # The rule set (reconstruction v1)
 
 Fixed before the prop-universe test and not changed since for the prop book. His own account adds desk limits (4c,
-26 Nov 2026) and an earlier breakeven (4d, 27 Nov 2026). Every number below is a parameter in `mentfx_sim/strategy.py`
+26 Nov 2026), an earlier breakeven (4d, 27 Nov 2026) and a weekly 50 SMA condition (4e, 28 Nov 2026); docs/RULESETS.md
+labels these versions by source. Every number below is a parameter in `mentfx_sim/strategy.py`
 (`DEFAULTS`) or `mentfx_sim/engine.py` (`PORTFOLIO_RULES`, `OWN_RULES`, `OWN_PARAMS`).
 
 ## Timeframes
@@ -108,6 +109,18 @@ the breakeven rate suggest he usually moved the stop earlier). It costs a little
 (Jul 2025 to Nov 2026: +0.01R against +0.06R, standard error about 0.13R). The prop book keeps +1R: there the same
 change cut the 2025-26 net cash from +$94k to -$13k. The setting lives in `engine.OWN_PARAMS` and in the state file's
 `own.params`; a backtest with `--rules '{"universe": "own"}'` uses it unless `--params` overrides it.
+
+## 4e. Weekly 50 SMA on his own account (from 28 Nov 2026)
+
+His account opens a long only while the 50-week simple moving average of the weekly closes, read on the last complete
+week (the screener's calendar rule), is at or above its value four weeks earlier; a short only while it is at or below.
+It is checked at entry, after the watchlist, so the watchlist is unchanged. Source: private course notes, settled
+against his journal: the condition held at 80.5% of his long entries against 64.1% of any hour of the same markets, and
+his trades made +1.38R on average when it held against +0.55R when it did not. On his desk-limited account (Feb 2024 to
+Nov 2026) it gives 390 trades and $1.40M against 393 and $1.42M, +0.22R a trade against +0.23R: the trades come slightly
+closer to his (share of his trades matched, F1, 13.8 and 9.9 in the two halves against 13.7 and 9.3), the results stay
+the same within the noise. The prop book does not use it. Settings: `w_sma50_gate`, `w_sma50_weeks` in
+`engine.OWN_PARAMS` and the state file's `own.params`; `tests/check_sma50_gate.py` re-checks every entry of a backtest.
 
 ## 5. The accounts
 

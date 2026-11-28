@@ -10,8 +10,9 @@ trades in his journal; where the journal cannot settle a difference it is marked
 | --- | --- | --- |
 | public v1 | His public material: the website's EVC timeframes, the free workbook's impulse-correction-impulse template, the free Structure indicator and the screener cheatsheet (RULES.md sections 1-4) | the prop book, from its start |
 | data v1 | public v1 plus desk limits fitted to his journal: a 3-market morning watchlist, desk hours, 2 trades a day and 3 a week (RULES.md 4c) | his own account, 26 Nov 2026 to run 3 |
-| data v2 | data v1 plus breakeven at +0.3R, fitted to his journal's win / breakeven / loss rates (RULES.md 4d) | his own account, from run 4 |
-| course v1 | Notes from his paid course. Research only: not in this repository and not used by either book | none |
+| data v2 | data v1 plus breakeven at +0.3R, fitted to his journal's win / breakeven / loss rates (RULES.md 4d) | his own account, runs 4-8 |
+| data v3 | data v2 plus a weekly 50 SMA flat or rising for longs (falling for shorts): a rule from private course notes that matched his journal's entries (RULES.md 4e) | his own account, from 28 Nov 2026 (the run log names its first run) |
+| course v1 | Notes from his paid course. Research only: not in this repository; of its rules, only the one in data v3 is used | none as a whole |
 
 The labels live in `mentfx_sim/engine.py` (`RULESET_PROP`, `RULESET_OWN`). Each state file names its rule set
 (`ruleset`) and keeps a log of changes (`rulesetLog`); each run writes both books' labels to `out/run_meta.json`, to

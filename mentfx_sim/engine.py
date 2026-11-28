@@ -37,7 +37,11 @@ OWN_RULES = {
 # 17.0 / 30.3 / 52.7% and 37% (his 331 trades: 23.9 / 38.4 / 37.8% and 26%), the closest of the management settings
 # tested; +0.23R a trade against +0.27R, a difference well inside the noise. On the prop book the same change cut the
 # 2025-26 net cash from +$94k to -$13k, so the prop book keeps +1R (the workbook's ICI template).
-OWN_PARAMS = {"be_at_r": 0.3}
+OWN_PARAMS = {"be_at_r": 0.3,
+              # data v3 (28 Nov 2026): new longs only while the weekly 50 SMA is flat or rising (shorts: flat or falling).
+              # From the course notes; it held at 80.5% of his entries against 64.1% of any hour, and his trades made +1.38R
+              # when it held against +0.55R when it did not (docs/RULES.md 4e). Checked at entry, after the watchlist.
+              "w_sma50_gate": True, "w_sma50_weeks": 4}
 
 # Rule sets are labelled by where their rules come from, and every run records which one each book used
 # (docs/RULESETS.md has the definitions and the history; out/run_meta.json and out/run_history.jsonl the per-run log).
@@ -45,8 +49,10 @@ OWN_PARAMS = {"be_at_r": 0.3}
 #              Structure indicator and screener cheatsheet (docs/RULES.md sections 1-4)
 #   data v1    public v1 + desk limits fitted to his journal (RULES 4c), his own account from 26 Nov 2026
 #   data v2    data v1 + breakeven at +0.3R fitted to his journal (RULES 4d), his own account from 27 Nov 2026
+#   data v3    data v2 + the weekly 50 SMA rule from the course notes, settled against his journal (RULES 4e), his own
+#              account from 28 Nov 2026
 RULESET_PROP = "public v1"
-RULESET_OWN = "data v2"
+RULESET_OWN = "data v3"
 # what each book used before its state carried a label (filled in once, by label_rulesets)
 DATA_V2_FROM = "2026-11-26T20:41:24Z"     # commit 3617a30, breakeven at +0.3R; run 4 was the first run on it
 
@@ -63,18 +69,21 @@ def _backfill(state, book):
             {"from": DATA_V2_FROM, "ruleset": "data v2", "note": "breakeven at +0.3R (commit 3617a30); first run on it: run 4"}]
 
 
-def label_rulesets(state, book):
-    """Make sure a state names its rule set and keeps a log of changes. Returns the label."""
+def label_rulesets(state, book, run_no=None):
+    """Make sure a state names its rule set and keeps a log of changes. Returns the label. `run_no` is the number the
+    coming run will carry (the prop book's counter, which the reports and the run log use); default: this state's."""
     want = RULESET_OWN if book == "own" else RULESET_PROP
     if "rulesetLog" not in state:
         state["rulesetLog"] = _backfill(state, book) if state.get("runs", 0) > 0 else []
+    if run_no is None:
+        run_no = state.get("runs", 0) + 1
     cur = state.get("ruleset")
     if cur != want:
         state["ruleset"] = want
         log = state["rulesetLog"]
         if not log or log[-1]["ruleset"] != want:
             log.append({"from": _iso(state.get("asOf", time.time())), "ruleset": want,
-                        "note": "first run on it: run %d" % (state.get("runs", 0) + 1)})
+                        "note": "first run on it: run %d" % run_no})
     return want
 
 
@@ -123,6 +132,37 @@ def new_state(manifest, start_ts, params=None, rules=None, ruleset=None):
             "cursor": {}, "symState": {}, "seq": 0, "open": {}, "closed": [], "signalsSeen": 0, "signalsSkipped": {},
             "accounts": accounts, "screener": [], "runs": 0, "lastDataTs": {},
             "ruleset": ruleset or RULESET_PROP, "rulesetLog": [{"from": _iso(start_ts), "ruleset": ruleset or RULESET_PROP, "note": "state created"}]}
+
+
+def weekly_sma50(sd):
+    """50-week simple moving average of the weekly closes (None for the first 49 weeks), cached on the symbol data."""
+    a = getattr(sd, "_w_sma50", None)
+    if a is None or len(a) != len(sd.w):
+        wc = [b[C] for b in sd.w]
+        a = [None] * len(wc)
+        for i in range(49, len(wc)):
+            a[i] = sum(wc[i - 49:i + 1]) / 50.0
+        sd._w_sma50 = a
+    return a
+
+
+def sma50_slope_ok(sma, wi, side, weeks):
+    """True when the 50 SMA at week wi is at or above (longs) / at or below (shorts) its value `weeks` weeks earlier;
+    True as well when there is not enough history to tell."""
+    if wi - weeks < 0 or wi >= len(sma) or sma[wi] is None or sma[wi - weeks] is None:
+        return True
+    return sma[wi] >= sma[wi - weeks] if side > 0 else sma[wi] <= sma[wi - weeks]
+
+
+def sma50_gate(sd, j, side, weeks=4):
+    """data v3: may a new trade on `side` start in the session after finished daily bar j? Reads the last complete
+    week (the same calendar rule as the screener), so a backtest and a live run agree."""
+    if j < 60:
+        return False
+    wi = sd.w_of_d[j] if sd.week_done(j) else sd.w_of_d[j] - 1
+    if wi < 25:
+        return False
+    return sma50_slope_ok(weekly_sma50(sd), wi, side, weeks)
 
 
 class Engine(object):
@@ -423,6 +463,8 @@ class Engine(object):
                     rd = ss["rd"]
                 if rd["bias"] == 0 or ss.get("tries", 0) >= p["max_tries"]:
                     continue
+                if p.get("w_sma50_gate") and not sma50_gate(sd, j, rd["bias"], p.get("w_sma50_weeks", 4)):
+                    continue
                 su = strategy.entry_setup(sd, k, rd["bias"])
                 if su is None:
                     continue
@@ -635,6 +677,9 @@ class Engine(object):
             if sym in open_syms:
                 o = open_syms[sym]
                 row["status"] = "in trade (%s, %+.2fR)" % ("long" if o["side"] > 0 else "short", o.get("markR", 0.0))
+            elif rd["bias"] != 0 and self.p.get("w_sma50_gate") and not sma50_gate(sd, j, rd["bias"], self.p.get("w_sma50_weeks", 4)):
+                row["status"] = "bias %s, but the weekly 50 SMA is %s: no new %ss" % (
+                    "long" if rd["bias"] > 0 else "short", "falling" if rd["bias"] > 0 else "rising", "long" if rd["bias"] > 0 else "short")
             elif rd["bias"] != 0:
                 # would the next bar have a live setup?
                 fake = es + [es[-1]]

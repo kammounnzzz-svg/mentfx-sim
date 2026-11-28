@@ -348,7 +348,7 @@ class OwnAccount(unittest.TestCase):
         self.assertEqual(own["ruleset"], engine.RULESET_OWN)
         old = dict(own); old.pop("ruleset"); old.pop("rulesetLog"); old["runs"] = 7
         self.assertEqual(engine.label_rulesets(old, "own"), engine.RULESET_OWN)
-        self.assertEqual([x["ruleset"] for x in old["rulesetLog"]], ["data v1", "data v2"])
+        self.assertEqual([x["ruleset"] for x in old["rulesetLog"]], ["data v1", "data v2", "data v3"])
         n = len(old["rulesetLog"])
         engine.label_rulesets(old, "own")
         self.assertEqual(len(old["rulesetLog"]), n)          # labelling again changes nothing
@@ -357,6 +357,33 @@ class OwnAccount(unittest.TestCase):
         # a state that never ran has no history to fill in: its log starts with the run about to happen
         self.assertEqual([(x["ruleset"], x["note"]) for x in fresh["rulesetLog"]], [("public v1", "first run on it: run 1")])
         self.assertEqual(fresh["ruleset"], "public v1")
+
+    def test_weekly_sma50_gate(self):
+        # data v3: longs only while the weekly 50 SMA is flat or rising, shorts only while it is flat or falling
+        from mentfx_sim import engine
+        sma = [None] * 49 + [100.0 + i for i in range(10)] + [109.0 - i for i in range(10)]
+        self.assertTrue(engine.sma50_slope_ok(sma, 55, 1, 4))        # rising: longs allowed
+        self.assertFalse(engine.sma50_slope_ok(sma, 55, -1, 4))      # ... shorts not
+        self.assertFalse(engine.sma50_slope_ok(sma, 66, 1, 4))       # falling: longs blocked
+        self.assertTrue(engine.sma50_slope_ok(sma, 66, -1, 4))
+        self.assertTrue(engine.sma50_slope_ok([5.0] * 60, 59, 1, 4))  # flat counts for both sides
+        self.assertTrue(engine.sma50_slope_ok([5.0] * 60, 59, -1, 4))
+        self.assertTrue(engine.sma50_slope_ok(sma, 50, 1, 4))        # not enough history to tell: allowed
+
+        class FakeSD(object):
+            def __init__(self, closes):
+                self.w = [(i * 604800, c, c, c, c, 0) for i, c in enumerate(closes)]
+                self.w_of_d = [min(len(closes) - 1, q // 5) for q in range(5 * len(closes))]
+            def week_done(self, j):
+                return j % 5 == 4
+        rising = FakeSD([10.0 + 0.1 * i for i in range(80)])
+        falling = FakeSD([30.0 - 0.1 * i for i in range(80)])
+        self.assertTrue(engine.sma50_gate(rising, 5 * 70 + 4, 1))
+        self.assertFalse(engine.sma50_gate(falling, 5 * 70 + 4, 1))
+        self.assertTrue(engine.sma50_gate(falling, 5 * 70 + 4, -1))
+        self.assertFalse(engine.sma50_gate(rising, 59, 1))           # too little daily history: no trade (as researched)
+        self.assertEqual(engine.OWN_PARAMS.get("w_sma50_gate"), True)
+        self.assertEqual(engine.RULESET_OWN, "data v3")
 
     def test_universe(self):
         from mentfx_sim import engine, instruments

@@ -12,7 +12,8 @@
   journal's own settings ($1M, 0.5% risk, no prop rules), so the rules can be judged on his terms too. It trades like
   one person at a desk: a 3-market watchlist each New York morning (scored by a model fitted to the markets he picked),
   entries 9:30am to 11pm New York, at most 2 new trades a day and 3 a week (`mentfx_sim/attention.py`). Its stop moves to
-  breakeven at +0.3R instead of +1R, which is closest to his journal's win / breakeven / loss rates (docs/RULES.md, 4d).
+  breakeven at +0.3R instead of +1R, which is closest to his journal's win / breakeven / loss rates (docs/RULES.md, 4d),
+  and it only buys while the weekly 50 SMA is flat or rising (4e). Its rule set is "data v3"; the prop book's "public v1".
 - One code path for backtest and live: a live run processes the bars that finished since the last run, so it is the next
   page of the same backtest. Standard-library Python 3.9+, no dependencies.
 
@@ -58,6 +59,7 @@ python3 tests/check_trades.py bt/state.json bars   # independent re-check of eve
 python3 tests/check_outage.py bars             # a failed download must not break anything (add "own" for his account)
 python3 -m mentfx_sim backtest --bars bars --manifest own_account.json --start 2024-02-01 --rules '{"universe": "own"}' --out own_bt --state own_bt/state.json --full-ledger
 python3 tests/check_watchlist.py own_bt/state.json bars   # his account: desk hours, budget, watchlist re-scored independently
+python3 tests/check_sma50_gate.py own_bt/state.json bars  # his account: every entry against the weekly 50 SMA rule
 ```
 
 Replaying the journal itself through the accounts (needs the workbook, which is not part of this repository):
@@ -84,7 +86,7 @@ python3 tools/fit_watchlist.py local/journal.csv bars --now 2026-11-26   # refit
 | `portfolio.json` | the 16 accounts and each firm's rules |
 | `own_account.json` | his own account: $1M, 0.5% risk, no prop rules |
 | `docs/RULES.md` | the rule set in words |
-| `docs/RULESETS.md` | rule-set labels by source (public v1, data v1, data v2) and which one each run used |
+| `docs/RULESETS.md` | rule-set labels by source (public v1, data v1 to v3) and which one each run used |
 | `state/state.json` | the live state: accounts, open trades, history (written by the workflow) |
 | `tools/gh_run.py` | one workflow run: the cycle plus `out/run_meta.json` and the run history |
 
