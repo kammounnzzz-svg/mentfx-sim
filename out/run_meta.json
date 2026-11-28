@@ -1,16 +1,16 @@
 {
- "startedAt": "2026-11-28T07:35:14Z",
- "finishedAt": "2026-11-28T07:36:04Z",
+ "startedAt": "2026-11-28T08:30:00Z",
+ "finishedAt": "2026-11-28T08:30:53Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
- "trigger": "workflow_dispatch",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/46121880777",
- "ranAt": "2026-11-28T07:36:01Z",
- "asOf": "2026-11-28T06:00:00Z",
- "stateSha256": "d9aed82368267a67200e909bbad346d91dab0448af40b98e59992ce9efac0bc2",
- "runs": 9,
+ "trigger": "schedule",
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/46126083776",
+ "ranAt": "2026-11-28T08:30:50Z",
+ "asOf": "2026-11-28T08:00:00Z",
+ "stateSha256": "cfb988f09c44785c906c84eaa0e182c7ff3224492f875bc804eda6e19fea57ae",
+ "runs": 10,
  "bars": 16,
  "newEvents": 1,
  "fetchFailures": [],
@@ -19,6 +19,6 @@
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261128T073601Z",
- "report": "Paper portfolio as of 2026-11-28 06:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $14,552; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: no closed trades yet; 2 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $999,872 (-0.01%), 0 open, 1 closed, average -0.03R after costs.\nHis watchlist for 2026-11-27: OKTA, SPOT, FROG (trades used today 1 of 2, this week 1 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 2 long-bias and 13 short-bias markets of 37; armed now: SOLUSD (sell stop at 70.97), ETHUSD (sell stop at 1647.68)."
+ "runId": "20261128T083050Z",
+ "report": "Paper portfolio as of 2026-11-28 08:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $10,410; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: no closed trades yet; 2 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $999,872 (-0.01%), 0 open, 1 closed, average -0.03R after costs.\nHis watchlist for 2026-11-27: OKTA, SPOT, FROG (trades used today 1 of 2, this week 1 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 2 long-bias and 13 short-bias markets of 37; armed now: SOLUSD (sell stop at 70.75), ETHUSD (sell stop at 1639.56)."
 }
