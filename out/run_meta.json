@@ -1,17 +1,17 @@
 {
- "startedAt": "2026-11-28T21:15:16Z",
- "finishedAt": "2026-11-28T21:15:59Z",
+ "startedAt": "2026-11-28T23:43:02Z",
+ "finishedAt": "2026-11-28T23:43:59Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
- "trigger": "workflow_dispatch",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/46190622939",
- "ranAt": "2026-11-28T21:15:56Z",
- "asOf": "2026-11-28T20:00:00Z",
- "stateSha256": "b4b8ec49807e52ebb50be495e8e5af0e5fd768e48a48f88f1f94bd3e1d64d627",
- "runs": 13,
- "bars": 32,
+ "trigger": "schedule",
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/46202923878",
+ "ranAt": "2026-11-28T23:43:55Z",
+ "asOf": "2026-11-28T22:00:00Z",
+ "stateSha256": "1092320d6ce6f125dca0640be1012f89c49e2ad1aa3b912d23e1c50d7d8bfc75",
+ "runs": 14,
+ "bars": 16,
  "newEvents": 0,
  "fetchFailures": [],
  "missing": [],
@@ -19,6 +19,6 @@
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261128T211556Z",
- "report": "Paper portfolio as of 2026-11-28 20:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $24,771; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: no closed trades yet; 2 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $999,872 (-0.01%), 0 open, 1 closed, average -0.03R after costs.\nHis watchlist for 2026-11-28: HYPEUSD, BNBUSD, BTCUSD (trades used today 0 of 2, this week 1 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 2 long-bias and 13 short-bias markets of 37; armed now: DOGEUSD (sell stop at 0.05614), ETHUSD (sell stop at 1639.25)."
+ "runId": "20261128T234355Z",
+ "report": "Paper portfolio as of 2026-11-28 22:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $23,489; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: no closed trades yet; 2 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $999,872 (-0.01%), 0 open, 1 closed, average -0.03R after costs.\nHis watchlist for 2026-11-28: HYPEUSD, BNBUSD, BTCUSD (trades used today 0 of 2, this week 1 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 2 long-bias and 13 short-bias markets of 37; armed now: none."
 }
