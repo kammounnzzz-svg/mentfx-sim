@@ -1,6 +1,6 @@
-Paper portfolio as of 2026-11-27 22:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $0; 0 failed attempts.
-Since the last run: 1 entry, 1 exit. His account: Buy OKTA at 205, stop 196.325 (1.85 ATR, 4.23% of price), RS 99%, watchlist #1 | His account: OKTA long: breakeven at 205 (+0.00R on that part)
-Rule set so far: no closed trades yet; 0 open.
+Paper portfolio as of 2026-11-28 04:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$4,262; 0 failed attempts.
+Since the last run: 2 entries, 0 exits. Sell ADAUSD at 0.14779, stop 0.15018 (1.09 ATR, 1.62% of price), RS 20% | Sell XLMUSD at 0.125783, stop 0.127653 (1.10 ATR, 1.49% of price), RS 40%
+Rule set so far: no closed trades yet; 2 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $999,872 (-0.01%), 0 open, 1 closed, average -0.03R after costs.
 His watchlist for 2026-11-27: OKTA, SPOT, FROG (trades used today 1 of 2, this week 1 of 3).
-Screener: 2 long-bias and 12 short-bias markets of 37; armed now: DOTUSD (sell stop at 0.6596), ADAUSD (sell stop at 0.14779), XLMUSD (sell stop at 0.125783), AVAXUSD (sell stop at 6.574).
+Screener: 2 long-bias and 12 short-bias markets of 37; armed now: DOTUSD (sell stop at 0.6584), SOLUSD (sell stop at 71.19), AVAXUSD (sell stop at 6.563).
