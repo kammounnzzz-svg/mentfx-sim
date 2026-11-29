@@ -1,16 +1,16 @@
 {
- "startedAt": "2026-11-29T07:33:22Z",
- "finishedAt": "2026-11-29T07:34:03Z",
+ "startedAt": "2026-11-29T10:56:56Z",
+ "finishedAt": "2026-11-29T10:57:49Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
- "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/46238528443",
- "ranAt": "2026-11-29T07:34:01Z",
- "asOf": "2026-11-29T06:00:00Z",
- "stateSha256": "de167226763de5f2e038825f01bef17e22df780f4f33bba348ccb87820de1d42",
- "runs": 16,
+ "trigger": "workflow_dispatch",
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/46254775104",
+ "ranAt": "2026-11-29T10:57:45Z",
+ "asOf": "2026-11-29T10:00:00Z",
+ "stateSha256": "fc21ca3c4a85ccd28cdbd29ea026a73b576872464910d587ebd7a71acfcd9936",
+ "runs": 17,
  "bars": 32,
  "newEvents": 0,
  "fetchFailures": [],
@@ -19,6 +19,6 @@
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261129T073401Z",
- "report": "Paper portfolio as of 2026-11-29 06:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $25,137; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: no closed trades yet; 2 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $999,872 (-0.01%), 0 open, 1 closed, average -0.03R after costs.\nHis watchlist for 2026-11-28: HYPEUSD, BNBUSD, BTCUSD (trades used today 0 of 2, this week 1 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 2 long-bias and 12 short-bias markets of 37; armed now: none."
+ "runId": "20261129T105745Z",
+ "report": "Paper portfolio as of 2026-11-29 10:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $48,545; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: no closed trades yet; 2 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $999,872 (-0.01%), 0 open, 1 closed, average -0.03R after costs.\nHis watchlist for 2026-11-28: HYPEUSD, BNBUSD, BTCUSD (trades used today 0 of 2, this week 1 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 2 long-bias and 12 short-bias markets of 37; armed now: none."
 }
