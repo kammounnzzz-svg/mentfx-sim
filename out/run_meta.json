@@ -1,24 +1,24 @@
 {
- "startedAt": "2026-11-30T11:40:57Z",
- "finishedAt": "2026-11-30T11:41:47Z",
+ "startedAt": "2026-11-30T23:38:18Z",
+ "finishedAt": "2026-11-30T23:38:59Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
- "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/46411537042",
- "ranAt": "2026-11-30T11:41:45Z",
- "asOf": "2026-11-30T10:00:00Z",
- "stateSha256": "fb397de5f7974b557e34668382135b7188dd2ae8f74bf994e027949622191e84",
- "runs": 21,
- "bars": 0,
- "newEvents": 0,
+ "trigger": "workflow_dispatch",
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/46538366568",
+ "ranAt": "2026-11-30T23:38:56Z",
+ "asOf": "2026-11-30T22:00:00Z",
+ "stateSha256": "8a4cf7d13d0bb3a20284ff864214d43f9b7e411da560357fd5011fe7b5d520ec",
+ "runs": 22,
+ "bars": 252,
+ "newEvents": 2,
  "fetchFailures": [],
  "missing": [],
  "rulesets": {
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261130T114145Z",
- "report": "Paper portfolio as of 2026-11-30 10:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $43,746; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: no closed trades yet; 2 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $999,872 (-0.01%), 0 open, 1 closed, average -0.03R after costs.\nHis watchlist for 2026-11-29: HYPEUSD, BNBUSD, BTCUSD (trades used today 0 of 2, this week 1 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 2 long-bias and 12 short-bias markets of 37; armed now: AVAXUSD (sell stop at 6.368), SOLUSD (sell stop at 71.14)."
+ "runId": "20261130T233856Z",
+ "report": "Paper portfolio as of 2026-11-30 22:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $33,694; 0 failed attempts.\nSince the last run: 4 entries, 0 exits. Buy V at 429.42, stop 425.667 (1.31 ATR, 0.87% of price), RS 100% | Buy AAPL at 355.5, stop 352.07 (1.23 ATR, 0.96% of price), RS 86% | His account: Buy SPOT at 619.98, stop 613.219 (0.99 ATR, 1.09% of price), RS 93%, watchlist #2\nRule set so far: no closed trades yet; 4 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,004,508 (+0.45%), 2 open, 1 closed, average -0.03R after costs.\nHis watchlist for 2026-11-30: OKTA, SPOT, FROG (trades used today 2 of 2, this week 2 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 2 long-bias and 12 short-bias markets of 37; armed now: none."
 }
