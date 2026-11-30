@@ -1,7 +1,7 @@
-Paper portfolio as of 2026-11-29 16:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $36,369; 0 failed attempts.
+Paper portfolio as of 2026-11-30 00:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $49,939; 0 failed attempts.
 Since the last run: no entries or exits.
 Rule set so far: no closed trades yet; 2 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $999,872 (-0.01%), 0 open, 1 closed, average -0.03R after costs.
 His watchlist for 2026-11-29: HYPEUSD, BNBUSD, BTCUSD (trades used today 0 of 2, this week 1 of 3).
 Rule sets this run: prop book public v1; his account data v3.
-Screener: 2 long-bias and 12 short-bias markets of 37; armed now: none.
+Screener: 2 long-bias and 13 short-bias markets of 37; armed now: none.
