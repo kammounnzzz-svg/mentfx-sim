@@ -1,17 +1,17 @@
 {
- "startedAt": "2026-12-01T19:32:02Z",
- "finishedAt": "2026-12-01T19:32:54Z",
+ "startedAt": "2026-12-01T23:15:28Z",
+ "finishedAt": "2026-12-01T23:17:00Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
  "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/46727375399",
- "ranAt": "2026-12-01T19:32:51Z",
- "asOf": "2026-12-01T19:30:00Z",
- "stateSha256": "ca2314cf4b2124768d8d88b65f1f7c9a497eb7505cf27016c19beb3978fa6a23",
- "runs": 26,
- "bars": 67,
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/46767982447",
+ "ranAt": "2026-12-01T23:16:56Z",
+ "asOf": "2026-12-01T22:00:00Z",
+ "stateSha256": "3a4e533380d62cd3311b04c1cdc895eb13a939acfd0047c6522e5c6bb3d79fc7",
+ "runs": 27,
+ "bars": 89,
  "newEvents": 0,
  "fetchFailures": [],
  "missing": [],
@@ -19,6 +19,6 @@
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261201T193251Z",
- "report": "Paper portfolio as of 2026-12-01 19:30 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$26,372; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 7 closed trades, 28.6% win / 14.3% breakeven / 57.1% loss, average -0.27R after costs, -1.9R in total; 0 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $999,229 (-0.08%), 0 open, 3 closed, average -0.05R after costs.\nHis watchlist for 2026-12-01: OKTA, FROG, USDCHF (trades used today 0 of 2, this week 2 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 3 long-bias and 15 short-bias markets of 37; armed now: none."
+ "runId": "20261201T231656Z",
+ "report": "Paper portfolio as of 2026-12-01 22:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$26,372; 0 failed attempts.\nSince the last run: 1 entry, 0 exits. His account: Buy FROG at 115.05, stop 112.243 (1.20 ATR, 2.44% of price), RS 99%, watchlist #2\nRule set so far: 7 closed trades, 28.6% win / 14.3% breakeven / 57.1% loss, average -0.27R after costs, -1.9R in total; 0 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $995,553 (-0.45%), 1 open, 3 closed, average -0.05R after costs.\nHis watchlist for 2026-12-01: OKTA, FROG, USDCHF (trades used today 1 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 3 long-bias and 15 short-bias markets of 37; armed now: none."
 }
