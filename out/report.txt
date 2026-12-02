@@ -1,7 +1,7 @@
-Paper portfolio as of 2026-12-02 16:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$24,557; 0 failed attempts.
-Since the last run: 0 entries, 1 exit. His account: FROG long: stop (gap) at 111.175 (-1.38R on that part)
-Rule set so far: 7 closed trades, 28.6% win / 14.3% breakeven / 57.1% loss, average -0.27R after costs, -1.9R in total; 2 open.
+Paper portfolio as of 2026-12-02 22:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$12,308; 0 failed attempts.
+Since the last run: 3 entries, 0 exits. Buy TSLA at 425.56, stop 421.132 (0.86 ATR, 1.04% of price), RS 100% | Buy AMZN at 262.7, stop 260.754 (0.71 ATR, 0.74% of price), RS 64% | Sell NVDA at 151.67, stop 153.561 (0.72 ATR, 1.25% of price), RS 0%
+Rule set so far: 7 closed trades, 28.6% win / 14.3% breakeven / 57.1% loss, average -0.27R after costs, -1.9R in total; 5 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.
 His watchlist for 2026-12-02: OKTA, FROG, USDCHF (trades used today 0 of 2, this week 3 of 3).
 Rule sets this run: prop book public v1; his account data v3.
-Screener: 4 long-bias and 14 short-bias markets of 37; armed now: SOLUSD (sell stop at 71.62).
+Screener: 4 long-bias and 14 short-bias markets of 37; armed now: AAVEUSD (sell stop at 95.07), NFLX (sell stop at 60.01), GOOG (sell stop at 287.79).
