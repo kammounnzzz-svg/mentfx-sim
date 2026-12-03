@@ -1,5 +1,5 @@
-Paper portfolio as of 2026-12-03 16:30 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $11,730; 0 failed attempts.
-Since the last run: 0 entries, 3 exits. AMZN long: stop (gap) at 258.15 (-2.34R on that part) | TSLA long: stop (gap) at 420.062 (-1.24R on that part) | NVDA short: breakeven at 151.67 (-0.00R on that part)
+Paper portfolio as of 2026-12-03 18:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $23,443; 0 failed attempts.
+Since the last run: no entries or exits.
 Rule set so far: 10 closed trades, 20.0% win / 20.0% breakeven / 60.0% loss, average -0.57R after costs, -5.7R in total; 2 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.
 His watchlist for 2026-12-03: OKTA, FROG, TSLA (trades used today 0 of 2, this week 3 of 3).
