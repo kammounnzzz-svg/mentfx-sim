@@ -1,17 +1,17 @@
 {
- "startedAt": "2026-12-05T01:17:21Z",
- "finishedAt": "2026-12-05T01:18:04Z",
+ "startedAt": "2026-12-05T02:28:19Z",
+ "finishedAt": "2026-12-05T02:29:03Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
- "trigger": "workflow_dispatch",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/47460332342",
- "ranAt": "2026-12-05T01:18:02Z",
- "asOf": "2026-12-05T00:00:00Z",
- "stateSha256": "3fb5c22d9e2f3a2e4bd6eb25ad8aa7720b3049e10c402ebdb12868c7f6b15179",
- "runs": 39,
- "bars": 68,
+ "trigger": "schedule",
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/47467713193",
+ "ranAt": "2026-12-05T02:29:00Z",
+ "asOf": "2026-12-05T02:00:00Z",
+ "stateSha256": "6de763d4a2a94068742142debe396cf4ca439ccb210936ee5d9bc916791d62eb",
+ "runs": 40,
+ "bars": 16,
  "newEvents": 0,
  "fetchFailures": [],
  "missing": [],
@@ -19,6 +19,6 @@
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261205T011802Z",
- "report": "Paper portfolio as of 2026-12-05 00:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $108,029; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 10 closed trades, 20.0% win / 20.0% breakeven / 60.0% loss, average -0.57R after costs, -5.7R in total; 4 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.\nHis watchlist for 2026-12-04: OKTA, FROG, TSLA (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 4 long-bias and 14 short-bias markets of 37; armed now: V (buy stop at 431.57)."
+ "runId": "20261205T022900Z",
+ "report": "Paper portfolio as of 2026-12-05 02:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $117,298; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 10 closed trades, 20.0% win / 20.0% breakeven / 60.0% loss, average -0.57R after costs, -5.7R in total; 4 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.\nHis watchlist for 2026-12-04: OKTA, FROG, TSLA (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 4 long-bias and 14 short-bias markets of 37; armed now: V (buy stop at 431.57)."
 }
