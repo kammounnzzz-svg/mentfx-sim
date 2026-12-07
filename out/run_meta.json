@@ -1,24 +1,24 @@
 {
- "startedAt": "2026-12-07T15:28:50Z",
- "finishedAt": "2026-12-07T15:29:31Z",
+ "startedAt": "2026-12-07T16:25:40Z",
+ "finishedAt": "2026-12-07T16:26:26Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
  "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/47854526265",
- "ranAt": "2026-12-07T15:29:28Z",
- "asOf": "2026-12-07T14:00:00Z",
- "stateSha256": "510687f8e90e7f7757528bf4c7bce725b4248b03a221cdffa35b034ac8e10a0d",
- "runs": 54,
- "bars": 66,
- "newEvents": 1,
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/47866274093",
+ "ranAt": "2026-12-07T16:26:23Z",
+ "asOf": "2026-12-07T16:00:00Z",
+ "stateSha256": "460db06c3f86bd5696756b5ecfb337f6a8ad1bf805a5180f064e4e6d584ad01d",
+ "runs": 55,
+ "bars": 37,
+ "newEvents": 4,
  "fetchFailures": [],
  "missing": [],
  "rulesets": {
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261207T152928Z",
- "report": "Paper portfolio as of 2026-12-07 14:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $63,245; 0 failed attempts.\nSince the last run: 1 entry, 0 exits. Sell XAGUSD at 45.545, stop 46.4062 (1.19 ATR, 1.89% of price), RS 0%\nRule set so far: 11 closed trades, 27.3% win / 18.2% breakeven / 54.5% loss, average -0.30R after costs, -3.3R in total; 4 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.\nHis watchlist for 2026-12-07: OKTA, TSLA, SPOT (trades used today 0 of 2, this week 0 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 4 long-bias and 13 short-bias markets of 37; armed now: DOTUSD (sell stop at 0.5111), SOLUSD (sell stop at 60.72)."
+ "runId": "20261207T162623Z",
+ "report": "Paper portfolio as of 2026-12-07 16:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $88,414; 0 failed attempts.\nSince the last run: 1 entry, 0 exits. Sell SOLUSD at 60.72, stop 63.0117 (1.60 ATR, 3.77% of price), RS 40%\nRule set so far: 11 closed trades, 27.3% win / 18.2% breakeven / 54.5% loss, average -0.30R after costs, -3.3R in total; 5 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.\nHis watchlist for 2026-12-07: OKTA, TSLA, SPOT (trades used today 0 of 2, this week 0 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 3 long-bias and 14 short-bias markets of 37; armed now: none."
 }
