@@ -1,7 +1,7 @@
-Paper portfolio as of 2026-12-08 04:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $75,876; 0 failed attempts.
+Paper portfolio as of 2026-12-08 08:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $75,528; 0 failed attempts.
 Since the last run: no entries or exits.
 Rule set so far: 12 closed trades, 25.0% win / 25.0% breakeven / 50.0% loss, average -0.28R after costs, -3.4R in total; 5 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.
 His watchlist for 2026-12-07: OKTA, TSLA, SPOT (trades used today 0 of 2, this week 0 of 3).
 Rule sets this run: prop book public v1; his account data v3.
-Screener: 3 long-bias and 14 short-bias markets of 37; armed now: V (buy stop at 434.42), NFLX (sell stop at 58.82), ADAUSD (sell stop at 0.12759), AVAXUSD (sell stop at 5.54), AVGO (sell stop at 308.09).
+Screener: 3 long-bias and 16 short-bias markets of 37; armed now: V (buy stop at 434.42), NFLX (sell stop at 58.82), UNIUSD (sell stop at 3.8846), AVGO (sell stop at 308.09).
