@@ -1,7 +1,7 @@
-Paper portfolio as of 2026-12-08 18:30 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $70,518; 0 failed attempts.
-Since the last run: 1 entry, 2 exits. Sell AVGO at 308.09, stop 311.062 (0.60 ATR, 0.96% of price), RS 43% | GOOG short: stop at 286.075 (-1.00R on that part) | AVGO short: stop at 311.062 (-1.00R on that part)
-Rule set so far: 14 closed trades, 21.4% win / 21.4% breakeven / 57.1% loss, average -0.39R after costs, -5.5R in total; 4 open.
+Paper portfolio as of 2026-12-09 04:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $80,427; 0 failed attempts.
+Since the last run: 2 entries, 0 exits. Buy V at 436.05, stop 433.596 (1.08 ATR, 0.56% of price), RS 100% | Buy AAPL at 352.72, stop 349.901 (1.29 ATR, 0.80% of price), RS 86%
+Rule set so far: 14 closed trades, 21.4% win / 21.4% breakeven / 57.1% loss, average -0.39R after costs, -5.5R in total; 6 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.
 His watchlist for 2026-12-08: OKTA, NET, ZS (trades used today 0 of 2, this week 0 of 3).
 Rule sets this run: prop book public v1; his account data v3.
-Screener: 2 long-bias and 16 short-bias markets of 37; armed now: V (buy stop at 436.05), AAPL (buy stop at 352.72), ASML (sell stop at 1324.06), GOOG (sell stop at 279.851), AVGO (sell stop at 305.55).
+Screener: 2 long-bias and 16 short-bias markets of 37; armed now: AAVEUSD (sell stop at 87.25), ASML (sell stop at 1327.72), GOOG (sell stop at 279.84).
