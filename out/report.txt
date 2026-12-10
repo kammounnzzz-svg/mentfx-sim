@@ -1,7 +1,7 @@
-Paper portfolio as of 2026-12-09 20:30 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $51,503; 0 failed attempts.
-Since the last run: 1 entry, 3 exits. Sell AVGO at 309.7, stop 315.121 (1.26 ATR, 1.75% of price), RS 50% | XAGUSD short: breakeven at 45.545 (-0.00R on that part) | SOLUSD short: stop at 63.0117 (-1.00R on that part) | AAPL long: stop at 349.901 (-1.00R on that part)
-Rule set so far: 17 closed trades, 17.6% win / 23.5% breakeven / 58.8% loss, average -0.45R after costs, -7.7R in total; 4 open.
+Paper portfolio as of 2026-12-10 08:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $33,547; 0 failed attempts.
+Since the last run: 0 entries, 1 exit. AVGO short: stop at 315.121 (-1.00R on that part)
+Rule set so far: 18 closed trades, 16.7% win / 22.2% breakeven / 61.1% loss, average -0.48R after costs, -8.7R in total; 3 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.
 His watchlist for 2026-12-09: OKTA, CRWD, ZS (trades used today 0 of 2, this week 0 of 3).
 Rule sets this run: prop book public v1; his account data v3.
-Screener: 3 long-bias and 16 short-bias markets of 37; armed now: none.
+Screener: 3 long-bias and 15 short-bias markets of 37; armed now: XAGUSD (sell stop at 45.13), XAUUSD (sell stop at 3780), SOLUSD (sell stop at 60.42).
