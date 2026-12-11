@@ -1,7 +1,7 @@
-Paper portfolio as of 2026-12-10 10:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $45,476; 0 failed attempts.
-Since the last run: 2 entries, 0 exits. Sell SOLUSD at 60.41, stop 61.297 (0.78 ATR, 1.47% of price), RS 47% | Sell XAGUSD at 45.13, stop 46.1535 (1.33 ATR, 2.27% of price), RS 0%
-Rule set so far: 18 closed trades, 16.7% win / 22.2% breakeven / 61.1% loss, average -0.48R after costs, -8.7R in total; 5 open.
+Paper portfolio as of 2026-12-11 02:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $25,457; 0 failed attempts.
+Since the last run: 1 entry, 3 exits. Sell ADAUSD at 0.12851, stop 0.131399 (1.32 ATR, 2.25% of price), RS 13% | SOLUSD short: breakeven at 60.41 (-0.00R on that part) | XAGUSD short: stop at 46.1535 (-1.00R on that part) | V long: breakeven at 436.05 (+0.00R on that part)
+Rule set so far: 21 closed trades, 14.3% win / 19.0% breakeven / 66.7% loss, average -0.47R after costs, -9.9R in total; 3 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.
-His watchlist for 2026-12-09: OKTA, CRWD, ZS (trades used today 0 of 2, this week 0 of 3).
+His watchlist for 2026-12-10: MSI, NET, ZS (trades used today 0 of 2, this week 0 of 3).
 Rule sets this run: prop book public v1; his account data v3.
-Screener: 3 long-bias and 15 short-bias markets of 37; armed now: XAUUSD (sell stop at 3778.1), UNIUSD (sell stop at 3.8502), ADAUSD (sell stop at 0.12872), AVAXUSD (sell stop at 5.679).
+Screener: 3 long-bias and 14 short-bias markets of 37; armed now: BABA (sell stop at 85.17).
