@@ -1,24 +1,24 @@
 {
- "startedAt": "2026-12-11T05:54:59Z",
- "finishedAt": "2026-12-11T05:55:40Z",
+ "startedAt": "2026-12-11T21:19:17Z",
+ "finishedAt": "2026-12-11T21:19:58Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
- "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/48724240229",
- "ranAt": "2026-12-11T05:55:37Z",
- "asOf": "2026-12-11T04:00:00Z",
- "stateSha256": "74d3da37ed5f3ef565dd4dc2839c2e28c70ee1f6fdf4423c2dc6cc81c26a4a15",
- "runs": 65,
- "bars": 22,
- "newEvents": 0,
+ "trigger": "workflow_dispatch",
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/48877936925",
+ "ranAt": "2026-12-11T21:19:56Z",
+ "asOf": "2026-12-11T20:30:00Z",
+ "stateSha256": "568b0a227f7f8a48a5549d5778f8d891477cb99c813192f4e7c8f3a0bdcddafc",
+ "runs": 66,
+ "bars": 266,
+ "newEvents": 1,
  "fetchFailures": [],
  "missing": [],
  "rulesets": {
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261211T055537Z",
- "report": "Paper portfolio as of 2026-12-11 04:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $28,335; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 21 closed trades, 14.3% win / 19.0% breakeven / 66.7% loss, average -0.47R after costs, -9.9R in total; 3 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.\nHis watchlist for 2026-12-10: MSI, NET, ZS (trades used today 0 of 2, this week 0 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 3 long-bias and 14 short-bias markets of 37; armed now: BABA (sell stop at 85.17), AAVEUSD (sell stop at 89.23)."
+ "runId": "20261211T211956Z",
+ "report": "Paper portfolio as of 2026-12-11 20:30 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$4,219; 0 failed attempts.\nSince the last run: 1 entry, 0 exits. Sell XAGUSD at 43.425, stop 44.5823 (1.55 ATR, 2.67% of price), RS 0%\nRule set so far: 21 closed trades, 14.3% win / 19.0% breakeven / 66.7% loss, average -0.47R after costs, -9.9R in total; 4 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.\nHis watchlist for 2026-12-11: PANW, ZS, CVNA (trades used today 0 of 2, this week 0 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 1 long-bias and 16 short-bias markets of 37; armed now: UNIUSD (sell stop at 3.685), GOOG (sell stop at 262.95), AAVEUSD (sell stop at 87.79)."
 }
