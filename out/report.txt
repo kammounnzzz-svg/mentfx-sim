@@ -1,5 +1,5 @@
-Paper portfolio as of 2026-12-13 18:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$15,818; 0 failed attempts.
-Since the last run: 1 entry, 0 exits. Sell SOLUSD at 57.38, stop 58.3227 (1.44 ATR, 1.64% of price), RS 27%
+Paper portfolio as of 2026-12-13 22:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$13,555; 0 failed attempts.
+Since the last run: no entries or exits.
 Rule set so far: 23 closed trades, 17.4% win / 17.4% breakeven / 65.2% loss, average -0.27R after costs, -6.2R in total; 4 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.
 His watchlist for 2026-12-13: HYPEUSD, PEPEUSD, BCHUSD (trades used today 0 of 2, this week 0 of 3).
