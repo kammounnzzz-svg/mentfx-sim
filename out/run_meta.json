@@ -1,17 +1,17 @@
 {
- "startedAt": "2026-12-12T14:51:15Z",
- "finishedAt": "2026-12-12T14:51:58Z",
+ "startedAt": "2026-12-13T03:13:38Z",
+ "finishedAt": "2026-12-13T03:14:19Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
- "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/48987838959",
- "ranAt": "2026-12-12T14:51:56Z",
- "asOf": "2026-12-12T14:00:00Z",
- "stateSha256": "15595cd934ba7539a81c72238d4593c77af80dddc8000deb0d208d7c3b721521",
- "runs": 69,
- "bars": 32,
+ "trigger": "workflow_dispatch",
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/49060407444",
+ "ranAt": "2026-12-13T03:14:16Z",
+ "asOf": "2026-12-13T02:00:00Z",
+ "stateSha256": "504f5d61c6b5fd860c304c16b076b02b99cf807d1858e4fc6d594fec87ef7634",
+ "runs": 70,
+ "bars": 96,
  "newEvents": 0,
  "fetchFailures": [],
  "missing": [],
@@ -19,6 +19,6 @@
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261212T145156Z",
- "report": "Paper portfolio as of 2026-12-12 14:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$2,213; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 22 closed trades, 18.2% win / 18.2% breakeven / 63.6% loss, average -0.23R after costs, -5.1R in total; 4 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.\nHis watchlist for 2026-12-12: HYPEUSD, BCHUSD, ZECUSD (trades used today 0 of 2, this week 0 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 1 long-bias and 16 short-bias markets of 37; armed now: UNIUSD (sell stop at 3.7743), GOOG (sell stop at 263.258), LINKUSD (sell stop at 7.169)."
+ "runId": "20261213T031416Z",
+ "report": "Paper portfolio as of 2026-12-13 02:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$3,524; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 22 closed trades, 18.2% win / 18.2% breakeven / 63.6% loss, average -0.23R after costs, -5.1R in total; 4 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.\nHis watchlist for 2026-12-12: HYPEUSD, BCHUSD, ZECUSD (trades used today 0 of 2, this week 0 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 1 long-bias and 16 short-bias markets of 37; armed now: GOOG (sell stop at 263.258), SOLUSD (sell stop at 56.87)."
 }
