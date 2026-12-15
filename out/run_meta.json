@@ -1,24 +1,24 @@
 {
- "startedAt": "2026-12-14T14:15:09Z",
- "finishedAt": "2026-12-14T14:15:59Z",
+ "startedAt": "2026-12-15T05:34:51Z",
+ "finishedAt": "2026-12-15T05:35:33Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
- "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/49306485117",
- "ranAt": "2026-12-14T14:15:56Z",
- "asOf": "2026-12-14T14:00:00Z",
- "stateSha256": "af478419b3cce959e0332909fdd42e93e747e882a193c3feb34af3a2798fea20",
- "runs": 77,
- "bars": 44,
- "newEvents": 0,
+ "trigger": "workflow_dispatch",
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/49472113782",
+ "ranAt": "2026-12-15T05:35:30Z",
+ "asOf": "2026-12-15T04:00:00Z",
+ "stateSha256": "8fddf3cce22dc8e92e775bebac8a3205b96b409c16ade8c65ac8b45505b39199",
+ "runs": 78,
+ "bars": 274,
+ "newEvents": 5,
  "fetchFailures": [],
  "missing": [],
  "rulesets": {
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261214T141556Z",
- "report": "Paper portfolio as of 2026-12-14 14:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$5,859; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 23 closed trades, 17.4% win / 17.4% breakeven / 65.2% loss, average -0.27R after costs, -6.2R in total; 4 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $992,107 (-0.79%), 0 open, 4 closed, average -0.40R after costs.\nHis watchlist for 2026-12-13: HYPEUSD, PEPEUSD, BCHUSD (trades used today 0 of 2, this week 0 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 1 long-bias and 16 short-bias markets of 37; armed now: GOOG (sell stop at 263.258)."
+ "runId": "20261215T053530Z",
+ "report": "Paper portfolio as of 2026-12-15 04:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $56,872; 0 failed attempts.\nSince the last run: 3 entries, 1 exit. His account: Buy MSI at 557.54, stop 553.547 (1.09 ATR, 0.72% of price), RS 96%, watchlist #3 | Sell GOOG at 263.87, stop 266.475 (1.04 ATR, 0.99% of price), RS 7% | Sell ASML at 1281.77, stop 1298.71 (1.11 ATR, 1.32% of price), RS 29% | His account: MSI long: stop at 553.547 (-1.00R on that part)\nRule set so far: 23 closed trades, 17.4% win / 17.4% breakeven / 65.2% loss, average -0.27R after costs, -6.2R in total; 6 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $986,353 (-1.36%), 0 open, 5 closed, average -0.55R after costs.\nHis watchlist for 2026-12-14: PANW, ZS, MSI (trades used today 1 of 2, this week 1 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 2 long-bias and 16 short-bias markets of 37; armed now: US2000 (sell stop at 2643.2), NFLX (sell stop at 59.25)."
 }
