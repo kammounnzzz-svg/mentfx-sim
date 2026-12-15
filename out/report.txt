@@ -1,7 +1,7 @@
-Paper portfolio as of 2026-12-15 04:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $56,872; 0 failed attempts.
-Since the last run: 3 entries, 1 exit. His account: Buy MSI at 557.54, stop 553.547 (1.09 ATR, 0.72% of price), RS 96%, watchlist #3 | Sell GOOG at 263.87, stop 266.475 (1.04 ATR, 0.99% of price), RS 7% | Sell ASML at 1281.77, stop 1298.71 (1.11 ATR, 1.32% of price), RS 29% | His account: MSI long: stop at 553.547 (-1.00R on that part)
+Paper portfolio as of 2026-12-15 08:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $53,184; 0 failed attempts.
+Since the last run: no entries or exits.
 Rule set so far: 23 closed trades, 17.4% win / 17.4% breakeven / 65.2% loss, average -0.27R after costs, -6.2R in total; 6 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $986,353 (-1.36%), 0 open, 5 closed, average -0.55R after costs.
 His watchlist for 2026-12-14: PANW, ZS, MSI (trades used today 1 of 2, this week 1 of 3).
 Rule sets this run: prop book public v1; his account data v3.
-Screener: 2 long-bias and 16 short-bias markets of 37; armed now: US2000 (sell stop at 2643.2), NFLX (sell stop at 59.25).
+Screener: 2 long-bias and 16 short-bias markets of 37; armed now: UNIUSD (sell stop at 3.7225), NFLX (sell stop at 59.25).
