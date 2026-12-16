@@ -1,7 +1,7 @@
-Paper portfolio as of 2026-12-15 10:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $45,914; 0 failed attempts.
-Since the last run: no entries or exits.
-Rule set so far: 23 closed trades, 17.4% win / 17.4% breakeven / 65.2% loss, average -0.27R after costs, -6.2R in total; 6 open.
+Paper portfolio as of 2026-12-16 00:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $85,166; 0 failed attempts.
+Since the last run: 3 entries, 3 exits. Sell US2000 at 2648.3, stop 2662.12 (1.12 ATR, 0.52% of price), RS 33% | Sell NFLX at 59.0501, stop 59.6674 (0.82 ATR, 1.05% of price), RS 36% | Sell GOOG at 260.27, stop 263.751 (1.44 ATR, 1.34% of price), RS 29% | XAGUSD short: breakeven at 43.425 (-0.00R on that part) | GOOG short: stop at 266.475 (-1.00R on that part) | ASML short: stop at 1298.71 (-1.00R on that part)
+Rule set so far: 26 closed trades, 15.4% win / 19.2% breakeven / 65.4% loss, average -0.32R after costs, -8.3R in total; 6 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $986,353 (-1.36%), 0 open, 5 closed, average -0.55R after costs.
-His watchlist for 2026-12-14: PANW, ZS, MSI (trades used today 1 of 2, this week 1 of 3).
+His watchlist for 2026-12-15: PANW, MSI, ZS (trades used today 0 of 2, this week 1 of 3).
 Rule sets this run: prop book public v1; his account data v3.
-Screener: 2 long-bias and 16 short-bias markets of 37; armed now: US2000 (sell stop at 2652.4), NFLX (sell stop at 59.25).
+Screener: 2 long-bias and 16 short-bias markets of 37; armed now: XAUUSD (sell stop at 3714.7), DOTUSD (sell stop at 0.5329), ASML (sell stop at 1271.21), AAVEUSD (sell stop at 85.49).
