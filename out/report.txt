@@ -1,7 +1,7 @@
-Paper portfolio as of 2026-12-17 12:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $6,393; 0 failed attempts.
-Since the last run: 0 entries, 1 exit. ADAUSD short: breakeven at 0.12851 (-0.00R on that part)
-Rule set so far: 30 closed trades, 16.7% win / 23.3% breakeven / 60.0% loss, average -0.27R after costs, -8.1R in total; 3 open.
-His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $986,300 (-1.37%), 1 open, 5 closed, average -0.55R after costs.
-His watchlist for 2026-12-16: PANW, ZS, CVNA (trades used today 1 of 2, this week 2 of 3).
+Paper portfolio as of 2026-12-17 16:30 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$20,289; 0 failed attempts.
+Since the last run: 0 entries, 2 exits. SOLUSD short: breakeven at 57.38 (-0.00R on that part) | US2000 short: breakeven at 2648.3 (-0.00R on that part)
+Rule set so far: 32 closed trades, 21.9% win / 21.9% breakeven / 56.2% loss, average -0.16R after costs, -5.2R in total; 1 open.
+His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $987,815 (-1.22%), 1 open, 5 closed, average -0.55R after costs.
+His watchlist for 2026-12-17: PANW, ZS, PLTR (trades used today 0 of 2, this week 2 of 3).
 Rule sets this run: prop book public v1; his account data v3.
-Screener: 2 long-bias and 16 short-bias markets of 37; armed now: BABA (sell stop at 82.91).
+Screener: 3 long-bias and 16 short-bias markets of 37; armed now: none.
