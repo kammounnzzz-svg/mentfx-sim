@@ -1,6 +1,6 @@
-Paper portfolio as of 2026-12-18 04:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$29,492; 0 failed attempts.
-Since the last run: no entries or exits.
-Rule set so far: 33 closed trades, 24.2% win / 21.2% breakeven / 54.5% loss, average -0.10R after costs, -3.4R in total; 2 open.
+Paper portfolio as of 2026-12-18 12:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$35,685; 0 failed attempts.
+Since the last run: 3 entries, 0 exits. Sell SOLUSD at 55.05, stop 56.1733 (1.30 ATR, 2.04% of price), RS 13% | Sell BTCUSD at 44333.9, stop 45054.6 (1.04 ATR, 1.63% of price), RS 20% | Sell XAGUSD at 42.61, stop 43.1123 (1.13 ATR, 1.18% of price), RS 0%
+Rule set so far: 33 closed trades, 24.2% win / 21.2% breakeven / 54.5% loss, average -0.10R after costs, -3.4R in total; 5 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $991,341 (-0.87%), 1 open, 5 closed, average -0.55R after costs.
 His watchlist for 2026-12-17: PANW, ZS, PLTR (trades used today 0 of 2, this week 2 of 3).
 Rule sets this run: prop book public v1; his account data v3.
