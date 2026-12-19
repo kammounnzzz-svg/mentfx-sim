@@ -1,16 +1,16 @@
 {
- "startedAt": "2026-12-19T18:54:59Z",
- "finishedAt": "2026-12-19T18:55:40Z",
+ "startedAt": "2026-12-19T21:23:49Z",
+ "finishedAt": "2026-12-19T21:24:30Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
  "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/50526424409",
- "ranAt": "2026-12-19T18:55:37Z",
- "asOf": "2026-12-19T18:00:00Z",
- "stateSha256": "bac39df03690e1f5293a812d739d80d0fe349ff33b813c4f17070faf077993e7",
- "runs": 105,
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/50541470573",
+ "ranAt": "2026-12-19T21:24:27Z",
+ "asOf": "2026-12-19T20:00:00Z",
+ "stateSha256": "b0ec473dcc74bb27838dee761a2f61ea443b66f1255437c6af2d8e515fe5cab6",
+ "runs": 106,
  "bars": 16,
  "newEvents": 0,
  "fetchFailures": [],
@@ -19,6 +19,6 @@
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261219T185537Z",
- "report": "Paper portfolio as of 2026-12-19 18:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$53,435; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 39 closed trades, 23.1% win / 17.9% breakeven / 59.0% loss, average -0.17R after costs, -6.5R in total; 1 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,001,277 (+0.13%), 1 open, 5 closed, average -0.55R after costs.\nHis watchlist for 2026-12-19: HYPEUSD, PEPEUSD, BONKUSD (trades used today 0 of 2, this week 2 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 3 long-bias and 16 short-bias markets of 37; armed now: V (buy stop at 429.59), BABA (sell stop at 83.61), PLTR (buy stop at 204.49)."
+ "runId": "20261219T212427Z",
+ "report": "Paper portfolio as of 2026-12-19 20:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$53,435; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 39 closed trades, 23.1% win / 17.9% breakeven / 59.0% loss, average -0.17R after costs, -6.5R in total; 1 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,001,277 (+0.13%), 1 open, 5 closed, average -0.55R after costs.\nHis watchlist for 2026-12-19: HYPEUSD, PEPEUSD, BONKUSD (trades used today 0 of 2, this week 2 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 3 long-bias and 16 short-bias markets of 37; armed now: V (buy stop at 429.59), BABA (sell stop at 83.61), PLTR (buy stop at 204.49)."
 }
