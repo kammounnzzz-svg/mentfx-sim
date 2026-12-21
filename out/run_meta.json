@@ -1,24 +1,24 @@
 {
- "startedAt": "2026-12-21T15:30:34Z",
- "finishedAt": "2026-12-21T15:31:16Z",
+ "startedAt": "2026-12-21T19:23:55Z",
+ "finishedAt": "2026-12-21T19:24:35Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
- "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/50834620985",
- "ranAt": "2026-12-21T15:31:13Z",
- "asOf": "2026-12-21T15:30:00Z",
- "stateSha256": "0f3fc92eb3c8b8cca8ecef83e557139d605dbe03f8eb7ea51683308193bdd209",
- "runs": 119,
- "bars": 81,
- "newEvents": 4,
+ "trigger": "workflow_dispatch",
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/50879822524",
+ "ranAt": "2026-12-21T19:24:33Z",
+ "asOf": "2026-12-21T18:30:00Z",
+ "stateSha256": "435e30d9e8ef84f7b148fabb617ec019a315288a26f9eb8483409441eec24e76",
+ "runs": 120,
+ "bars": 89,
+ "newEvents": 2,
  "fetchFailures": [],
  "missing": [],
  "rulesets": {
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261221T153113Z",
- "report": "Paper portfolio as of 2026-12-21 15:30 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$41,980; 0 failed attempts.\nSince the last run: 3 entries, 0 exits. Sell SOLUSD at 58.61, stop 59.4899 (1.10 ATR, 1.50% of price), RS 20% | Sell XAUUSD at 3661.6, stop 3691.4 (1.49 ATR, 0.81% of price), RS 0% | His account: Buy MSI at 559.99, stop 556.204 (1.08 ATR, 0.68% of price), RS 95%, watchlist #3\nRule set so far: 41 closed trades, 22.0% win / 17.1% breakeven / 61.0% loss, average -0.21R after costs, -8.7R in total; 4 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,000,942 (+0.09%), 2 open, 5 closed, average -0.55R after costs.\nHis watchlist for 2026-12-21: ZS, CVNA, MSI (trades used today 1 of 2, this week 1 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 4 long-bias and 17 short-bias markets of 37; armed now: XAGUSD (sell stop at 42.57)."
+ "runId": "20261221T192433Z",
+ "report": "Paper portfolio as of 2026-12-21 18:30 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$33,647; 0 failed attempts.\nSince the last run: 0 entries, 1 exit. His account: MSI long: breakeven at 559.99 (+0.00R on that part)\nRule set so far: 41 closed trades, 22.0% win / 17.1% breakeven / 61.0% loss, average -0.21R after costs, -8.7R in total; 4 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,001,111 (+0.11%), 1 open, 6 closed, average -0.48R after costs.\nHis watchlist for 2026-12-21: ZS, CVNA, MSI (trades used today 1 of 2, this week 1 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 4 long-bias and 17 short-bias markets of 37; armed now: none."
 }
