@@ -1,7 +1,7 @@
-Paper portfolio as of 2026-12-21 08:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$82,704; 0 failed attempts.
-Since the last run: no entries or exits.
-Rule set so far: 41 closed trades, 22.0% win / 17.1% breakeven / 61.0% loss, average -0.21R after costs, -8.7R in total; 2 open.
-His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,001,277 (+0.13%), 1 open, 5 closed, average -0.55R after costs.
-His watchlist for 2026-12-20: HYPEUSD, BCHUSD, PEPEUSD (trades used today 0 of 2, this week 2 of 3).
+Paper portfolio as of 2026-12-21 15:30 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$41,980; 0 failed attempts.
+Since the last run: 3 entries, 0 exits. Sell SOLUSD at 58.61, stop 59.4899 (1.10 ATR, 1.50% of price), RS 20% | Sell XAUUSD at 3661.6, stop 3691.4 (1.49 ATR, 0.81% of price), RS 0% | His account: Buy MSI at 559.99, stop 556.204 (1.08 ATR, 0.68% of price), RS 95%, watchlist #3
+Rule set so far: 41 closed trades, 22.0% win / 17.1% breakeven / 61.0% loss, average -0.21R after costs, -8.7R in total; 4 open.
+His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,000,942 (+0.09%), 2 open, 5 closed, average -0.55R after costs.
+His watchlist for 2026-12-21: ZS, CVNA, MSI (trades used today 1 of 2, this week 1 of 3).
 Rule sets this run: prop book public v1; his account data v3.
-Screener: 3 long-bias and 17 short-bias markets of 37; armed now: V (buy stop at 429.59), XAUUSD (sell stop at 3661.6), BABA (sell stop at 83.61), SOLUSD (sell stop at 58.58), PLTR (buy stop at 204.49).
+Screener: 4 long-bias and 17 short-bias markets of 37; armed now: XAGUSD (sell stop at 42.57).
