@@ -1,7 +1,7 @@
-Paper portfolio as of 2026-12-21 22:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$38,725; 0 failed attempts.
-Since the last run: 2 entries, 0 exits. His account: Buy ZS at 287.46, stop 281.844 (1.30 ATR, 1.95% of price), RS 99%, watchlist #1 | Buy V at 432.97, stop 431.617 (0.66 ATR, 0.31% of price), RS 100%
-Rule set so far: 41 closed trades, 22.0% win / 17.1% breakeven / 61.0% loss, average -0.21R after costs, -8.7R in total; 5 open.
+Paper portfolio as of 2026-12-22 06:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$26,100; 0 failed attempts.
+Since the last run: 1 entry, 1 exit. Sell DOTUSD at 0.5444, stop 0.555863 (1.58 ATR, 2.11% of price), RS 7% | SOLUSD short: trail (d_ema10) at 57.54 (+1.22R on that part)
+Rule set so far: 42 closed trades, 23.8% win / 16.7% breakeven / 59.5% loss, average -0.18R after costs, -7.6R in total; 5 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,000,437 (+0.04%), 2 open, 6 closed, average -0.48R after costs.
 His watchlist for 2026-12-21: ZS, CVNA, MSI (trades used today 2 of 2, this week 2 of 3).
 Rule sets this run: prop book public v1; his account data v3.
-Screener: 4 long-bias and 17 short-bias markets of 37; armed now: XAGUSD (sell stop at 42.12), PLTR (buy stop at 208.88).
+Screener: 4 long-bias and 15 short-bias markets of 37; armed now: PLTR (buy stop at 208.88).
