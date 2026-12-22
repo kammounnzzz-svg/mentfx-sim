@@ -1,24 +1,24 @@
 {
- "startedAt": "2026-12-22T06:47:11Z",
- "finishedAt": "2026-12-22T06:48:06Z",
+ "startedAt": "2026-12-22T15:54:34Z",
+ "finishedAt": "2026-12-22T15:55:20Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
  "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/50993597767",
- "ranAt": "2026-12-22T06:48:04Z",
- "asOf": "2026-12-22T06:00:00Z",
- "stateSha256": "04a4c4987c26201e37aca78d9d5190bb0de0c54a17f5b14bbf281cf5b22d828a",
- "runs": 122,
- "bars": 88,
- "newEvents": 2,
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/51101943824",
+ "ranAt": "2026-12-22T15:55:17Z",
+ "asOf": "2026-12-22T15:30:00Z",
+ "stateSha256": "178665327568d189e3c47969d87e5249f79e7caea704be1a1e65ac77503d6f72",
+ "runs": 123,
+ "bars": 103,
+ "newEvents": 3,
  "fetchFailures": [],
  "missing": [],
  "rulesets": {
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261222T064804Z",
- "report": "Paper portfolio as of 2026-12-22 06:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$26,100; 0 failed attempts.\nSince the last run: 1 entry, 1 exit. Sell DOTUSD at 0.5444, stop 0.555863 (1.58 ATR, 2.11% of price), RS 7% | SOLUSD short: trail (d_ema10) at 57.54 (+1.22R on that part)\nRule set so far: 42 closed trades, 23.8% win / 16.7% breakeven / 59.5% loss, average -0.18R after costs, -7.6R in total; 5 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,000,437 (+0.04%), 2 open, 6 closed, average -0.48R after costs.\nHis watchlist for 2026-12-21: ZS, CVNA, MSI (trades used today 2 of 2, this week 2 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 4 long-bias and 15 short-bias markets of 37; armed now: PLTR (buy stop at 208.88)."
+ "runId": "20261222T155517Z",
+ "report": "Paper portfolio as of 2026-12-22 15:30 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L $20,428; 0 failed attempts.\nSince the last run: 0 entries, 1 exit. His account: ZS long: stop at 281.844 (-1.00R on that part)\nRule set so far: 42 closed trades, 23.8% win / 16.7% breakeven / 59.5% loss, average -0.18R after costs, -7.6R in total; 5 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $996,436 (-0.36%), 1 open, 7 closed, average -0.56R after costs.\nHis watchlist for 2026-12-22: CRWD, OKTA, ZS (trades used today 0 of 2, this week 2 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 4 long-bias and 15 short-bias markets of 37; armed now: XRPUSD (sell stop at 0.738)."
 }
