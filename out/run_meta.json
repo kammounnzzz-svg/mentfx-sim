@@ -1,17 +1,17 @@
 {
- "startedAt": "2026-12-23T19:01:52Z",
- "finishedAt": "2026-12-23T19:02:33Z",
+ "startedAt": "2026-12-23T23:27:41Z",
+ "finishedAt": "2026-12-23T23:28:22Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
- "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/51413637360",
- "ranAt": "2026-12-23T19:02:30Z",
- "asOf": "2026-12-23T18:30:00Z",
- "stateSha256": "47294cb88761c60225efd5106f63bd2eb1fda7d69272ef81a762074f7cf4324a",
- "runs": 129,
- "bars": 15,
+ "trigger": "workflow_dispatch",
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/51463466182",
+ "ranAt": "2026-12-23T23:28:20Z",
+ "asOf": "2026-12-23T22:00:00Z",
+ "stateSha256": "74f576f0503f021e9820ac3a7e27832ea0d74184302d1d75ffcaee7b3f77e1e2",
+ "runs": 130,
+ "bars": 104,
  "newEvents": 0,
  "fetchFailures": [],
  "missing": [],
@@ -19,6 +19,6 @@
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261223T190230Z",
- "report": "Paper portfolio as of 2026-12-23 18:30 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$47,012; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 46 closed trades, 21.7% win / 17.4% breakeven / 60.9% loss, average -0.22R after costs, -10.0R in total; 5 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,002,165 (+0.22%), 2 open, 7 closed, average -0.56R after costs.\nHis watchlist for 2026-12-23: CRWD, OKTA, ZS (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 4 long-bias and 16 short-bias markets of 37; armed now: AMZN (buy stop at 272.01), ASML (sell stop at 1340.6)."
+ "runId": "20261223T232820Z",
+ "report": "Paper portfolio as of 2026-12-23 22:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$55,730; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 46 closed trades, 21.7% win / 17.4% breakeven / 60.9% loss, average -0.22R after costs, -10.0R in total; 5 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,001,958 (+0.20%), 2 open, 7 closed, average -0.56R after costs.\nHis watchlist for 2026-12-23: CRWD, OKTA, ZS (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 4 long-bias and 16 short-bias markets of 37; armed now: none."
 }
