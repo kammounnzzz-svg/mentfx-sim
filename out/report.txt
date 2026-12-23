@@ -1,7 +1,7 @@
-Paper portfolio as of 2026-12-23 18:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$48,562; 0 failed attempts.
-Since the last run: 3 entries, 1 exit. Sell ADAUSD at 0.12571, stop 0.128532 (1.26 ATR, 2.25% of price), RS 33% | Sell UNIUSD at 4.203, stop 4.26465 (0.71 ATR, 1.47% of price), RS 47% | Buy PLTR at 206.02, stop 203.133 (1.23 ATR, 1.40% of price), RS 86% | UNIUSD short: stop at 4.26465 (-1.00R on that part)
+Paper portfolio as of 2026-12-23 18:30 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$47,012; 0 failed attempts.
+Since the last run: no entries or exits.
 Rule set so far: 46 closed trades, 21.7% win / 17.4% breakeven / 60.9% loss, average -0.22R after costs, -10.0R in total; 5 open.
-His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,001,073 (+0.11%), 2 open, 7 closed, average -0.56R after costs.
+His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,002,165 (+0.22%), 2 open, 7 closed, average -0.56R after costs.
 His watchlist for 2026-12-23: CRWD, OKTA, ZS (trades used today 0 of 2, this week 3 of 3).
 Rule sets this run: prop book public v1; his account data v3.
-Screener: 4 long-bias and 16 short-bias markets of 37; armed now: ASML (sell stop at 1333.73).
+Screener: 4 long-bias and 16 short-bias markets of 37; armed now: AMZN (buy stop at 272.01), ASML (sell stop at 1340.6).
