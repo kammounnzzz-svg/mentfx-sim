@@ -1,24 +1,24 @@
 {
- "startedAt": "2026-12-23T11:52:37Z",
- "finishedAt": "2026-12-23T11:53:18Z",
+ "startedAt": "2026-12-23T18:09:05Z",
+ "finishedAt": "2026-12-23T18:09:50Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
- "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/51325462874",
- "ranAt": "2026-12-23T11:53:14Z",
- "asOf": "2026-12-23T10:00:00Z",
- "stateSha256": "7a042de1d2636f9b7532a2ed3dda553f71b8d14f2ebab8be8112f7eab71c800c",
- "runs": 127,
- "bars": 0,
- "newEvents": 0,
+ "trigger": "workflow_dispatch",
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/51402916013",
+ "ranAt": "2026-12-23T18:09:47Z",
+ "asOf": "2026-12-23T18:00:00Z",
+ "stateSha256": "b0d3519acd6dda295e4d228e95004cba09cf7f2c553b2591edef78ba850bdaf0",
+ "runs": 128,
+ "bars": 133,
+ "newEvents": 4,
  "fetchFailures": [],
  "missing": [],
  "rulesets": {
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261223T115314Z",
- "report": "Paper portfolio as of 2026-12-23 10:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$34,988; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 45 closed trades, 22.2% win / 17.8% breakeven / 60.0% loss, average -0.20R after costs, -8.9R in total; 3 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $996,355 (-0.36%), 2 open, 7 closed, average -0.56R after costs.\nHis watchlist for 2026-12-22: CRWD, OKTA, ZS (trades used today 1 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 4 long-bias and 16 short-bias markets of 37; armed now: NVDA (sell stop at 134.7), XAGUSD (sell stop at 40.975), PLTR (buy stop at 205.89), UNIUSD (sell stop at 4.1992)."
+ "runId": "20261223T180947Z",
+ "report": "Paper portfolio as of 2026-12-23 18:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$48,562; 0 failed attempts.\nSince the last run: 3 entries, 1 exit. Sell ADAUSD at 0.12571, stop 0.128532 (1.26 ATR, 2.25% of price), RS 33% | Sell UNIUSD at 4.203, stop 4.26465 (0.71 ATR, 1.47% of price), RS 47% | Buy PLTR at 206.02, stop 203.133 (1.23 ATR, 1.40% of price), RS 86% | UNIUSD short: stop at 4.26465 (-1.00R on that part)\nRule set so far: 46 closed trades, 21.7% win / 17.4% breakeven / 60.9% loss, average -0.22R after costs, -10.0R in total; 5 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,001,073 (+0.11%), 2 open, 7 closed, average -0.56R after costs.\nHis watchlist for 2026-12-23: CRWD, OKTA, ZS (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 4 long-bias and 16 short-bias markets of 37; armed now: ASML (sell stop at 1333.73)."
 }
