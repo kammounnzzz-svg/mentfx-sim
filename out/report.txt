@@ -1,5 +1,5 @@
 Paper portfolio as of 2026-12-23 10:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$34,988; 0 failed attempts.
-Since the last run: 1 entry, 1 exit. Sell US2000 at 2691, stop 2702 (1.38 ATR, 0.41% of price), RS 33% | US2000 short: stop at 2702 (-1.00R on that part)
+Since the last run: no entries or exits.
 Rule set so far: 45 closed trades, 22.2% win / 17.8% breakeven / 60.0% loss, average -0.20R after costs, -8.9R in total; 3 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $996,355 (-0.36%), 2 open, 7 closed, average -0.56R after costs.
 His watchlist for 2026-12-22: CRWD, OKTA, ZS (trades used today 1 of 2, this week 3 of 3).
