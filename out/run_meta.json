@@ -1,24 +1,24 @@
 {
- "startedAt": "2026-12-24T08:55:21Z",
- "finishedAt": "2026-12-24T08:56:15Z",
+ "startedAt": "2026-12-24T11:53:01Z",
+ "finishedAt": "2026-12-24T11:53:56Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
- "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/51550077041",
- "ranAt": "2026-12-24T08:56:13Z",
- "asOf": "2026-12-24T08:00:00Z",
- "stateSha256": "e566d2ace5f2e2a1a869916f26b638af3352cf91abe82f35b2ab2d20c2f4e938",
- "runs": 133,
- "bars": 60,
- "newEvents": 1,
+ "trigger": "workflow_dispatch",
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/51579341681",
+ "ranAt": "2026-12-24T11:53:54Z",
+ "asOf": "2026-12-24T10:00:00Z",
+ "stateSha256": "1516a064233ff3c71e2b5b73555e991b66c8f1d95783b735121a0c2dc59ea457",
+ "runs": 134,
+ "bars": 16,
+ "newEvents": 0,
  "fetchFailures": [],
  "missing": [],
  "rulesets": {
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261224T085613Z",
- "report": "Paper portfolio as of 2026-12-24 08:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$71,539; 0 failed attempts.\nSince the last run: 0 entries, 1 exit. ADAUSD short: stop at 0.128532 (-1.00R on that part)\nRule set so far: 47 closed trades, 21.3% win / 17.0% breakeven / 61.7% loss, average -0.24R after costs, -11.1R in total; 4 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,001,958 (+0.20%), 2 open, 7 closed, average -0.56R after costs.\nHis watchlist for 2026-12-23: CRWD, OKTA, ZS (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 5 long-bias and 15 short-bias markets of 37; armed now: TSLA (buy stop at 394.97)."
+ "runId": "20261224T115354Z",
+ "report": "Paper portfolio as of 2026-12-24 10:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$71,539; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 47 closed trades, 21.3% win / 17.0% breakeven / 61.7% loss, average -0.24R after costs, -11.1R in total; 4 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,001,958 (+0.20%), 2 open, 7 closed, average -0.56R after costs.\nHis watchlist for 2026-12-23: CRWD, OKTA, ZS (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 5 long-bias and 15 short-bias markets of 37; armed now: TSLA (buy stop at 394.97)."
 }
