@@ -1,17 +1,17 @@
 {
- "startedAt": "2026-12-25T07:04:34Z",
- "finishedAt": "2026-12-25T07:05:24Z",
+ "startedAt": "2026-12-25T13:54:10Z",
+ "finishedAt": "2026-12-25T13:55:03Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
  "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/51744360419",
- "ranAt": "2026-12-25T07:05:21Z",
- "asOf": "2026-12-25T06:00:00Z",
- "stateSha256": "893d2371f558a9135e340ac252ac2e347f38934f4319ecd95d27b0f776bedbbc",
- "runs": 138,
- "bars": 0,
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/51795502118",
+ "ranAt": "2026-12-25T13:55:00Z",
+ "asOf": "2026-12-25T12:00:00Z",
+ "stateSha256": "6b55783599b3d0ac865332674f4fda8aa6f63c8650ad57fd3cff3e73dd7e3e66",
+ "runs": 139,
+ "bars": 48,
  "newEvents": 0,
  "fetchFailures": [],
  "missing": [],
@@ -19,6 +19,6 @@
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261225T070521Z",
- "report": "Paper portfolio as of 2026-12-25 06:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$60,246; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 48 closed trades, 20.8% win / 18.8% breakeven / 60.4% loss, average -0.23R after costs, -11.2R in total; 3 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,003,138 (+0.31%), 2 open, 7 closed, average -0.56R after costs.\nHis watchlist for 2026-12-24: CRWD, ZS, FROG (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 5 long-bias and 9 short-bias markets of 37; armed now: none."
+ "runId": "20261225T135500Z",
+ "report": "Paper portfolio as of 2026-12-25 12:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$60,246; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 48 closed trades, 20.8% win / 18.8% breakeven / 60.4% loss, average -0.23R after costs, -11.2R in total; 3 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,003,138 (+0.31%), 2 open, 7 closed, average -0.56R after costs.\nHis watchlist for 2026-12-24: CRWD, ZS, FROG (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 5 long-bias and 10 short-bias markets of 37; armed now: none."
 }
