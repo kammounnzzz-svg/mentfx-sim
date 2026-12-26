@@ -1,17 +1,17 @@
 {
- "startedAt": "2026-12-26T16:41:18Z",
- "finishedAt": "2026-12-26T16:42:00Z",
+ "startedAt": "2026-12-26T18:53:58Z",
+ "finishedAt": "2026-12-26T18:54:41Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
  "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/51976903356",
- "ranAt": "2026-12-26T16:41:58Z",
- "asOf": "2026-12-26T16:00:00Z",
- "stateSha256": "f06ab3e1ab6a7d593d6804024c31388c4bb46a89f01c531bd31ed14f310a95e6",
- "runs": 148,
- "bars": 32,
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/51992962451",
+ "ranAt": "2026-12-26T18:54:37Z",
+ "asOf": "2026-12-26T18:00:00Z",
+ "stateSha256": "cf3a39081fdbea20e08de6c129b6316b10da6aa9dbad7c18697c34831a8b3870",
+ "runs": 149,
+ "bars": 16,
  "newEvents": 0,
  "fetchFailures": [],
  "missing": [],
@@ -19,6 +19,6 @@
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261226T164158Z",
- "report": "Paper portfolio as of 2026-12-26 16:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$48,529; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 48 closed trades, 20.8% win / 18.8% breakeven / 60.4% loss, average -0.23R after costs, -11.2R in total; 5 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,003,138 (+0.31%), 2 open, 7 closed, average -0.56R after costs.\nHis watchlist for 2026-12-26: HYPEUSD, AAVEUSD, ZECUSD (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 5 long-bias and 10 short-bias markets of 37; armed now: NEARUSD (sell stop at 2.2064), SOLUSD (sell stop at 59.58), XRPUSD (sell stop at 0.7979)."
+ "runId": "20261226T185437Z",
+ "report": "Paper portfolio as of 2026-12-26 18:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$44,190; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 48 closed trades, 20.8% win / 18.8% breakeven / 60.4% loss, average -0.23R after costs, -11.2R in total; 5 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,003,138 (+0.31%), 2 open, 7 closed, average -0.56R after costs.\nHis watchlist for 2026-12-26: HYPEUSD, AAVEUSD, ZECUSD (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 5 long-bias and 10 short-bias markets of 37; armed now: XRPUSD (sell stop at 0.8014)."
 }
