@@ -1,24 +1,24 @@
 {
- "startedAt": "2026-12-28T06:44:23Z",
- "finishedAt": "2026-12-28T06:45:17Z",
+ "startedAt": "2026-12-28T12:18:50Z",
+ "finishedAt": "2026-12-28T12:19:31Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
- "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/52241847951",
- "ranAt": "2026-12-28T06:45:15Z",
- "asOf": "2026-12-28T06:00:00Z",
- "stateSha256": "bcfcf2dd62f277c2b24bc7f1f71ba0a1b0333b59c11ee17eeb3ba3d72b87507c",
- "runs": 158,
- "bars": 44,
- "newEvents": 0,
+ "trigger": "workflow_dispatch",
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/52293367740",
+ "ranAt": "2026-12-28T12:19:28Z",
+ "asOf": "2026-12-28T12:00:00Z",
+ "stateSha256": "9041ab155fab8f74a20201b53841b864f41450c3f141b3ef2c4458478c4ef679",
+ "runs": 159,
+ "bars": 66,
+ "newEvents": 1,
  "fetchFailures": [],
  "missing": [],
  "rulesets": {
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261228T064515Z",
- "report": "Paper portfolio as of 2026-12-28 06:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$22,494; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 48 closed trades, 20.8% win / 18.8% breakeven / 60.4% loss, average -0.23R after costs, -11.2R in total; 5 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 169 markets, no prop rules): equity $1,003,138 (+0.31%), 2 open, 7 closed, average -0.56R after costs.\nHis watchlist for 2026-12-27: HYPEUSD, AAVEUSD, ZECUSD (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 5 long-bias and 10 short-bias markets of 37; armed now: none.\nData gaps this run: download failed for none; not loaded: his account: DUO, his account: MIRA."
+ "runId": "20261228T121928Z",
+ "report": "Paper portfolio as of 2026-12-28 12:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$12,420; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 48 closed trades, 20.8% win / 18.8% breakeven / 60.4% loss, average -0.23R after costs, -11.2R in total; 5 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 169 markets, no prop rules): equity $1,003,138 (+0.31%), 2 open, 7 closed, average -0.56R after costs.\nHis watchlist for 2026-12-27: HYPEUSD, AAVEUSD, ZECUSD (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 5 long-bias and 10 short-bias markets of 37; armed now: XAGUSD (sell stop at 41.67), XAUUSD (sell stop at 3600).\nData gaps this run: download failed for none; not loaded: his account: DUO, his account: MIRA."
 }
