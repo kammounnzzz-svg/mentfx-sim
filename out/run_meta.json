@@ -1,24 +1,24 @@
 {
- "startedAt": "2026-12-28T12:18:50Z",
- "finishedAt": "2026-12-28T12:19:31Z",
+ "startedAt": "2026-12-28T19:07:14Z",
+ "finishedAt": "2026-12-28T19:07:55Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
- "trigger": "workflow_dispatch",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/52293367740",
- "ranAt": "2026-12-28T12:19:28Z",
- "asOf": "2026-12-28T12:00:00Z",
- "stateSha256": "9041ab155fab8f74a20201b53841b864f41450c3f141b3ef2c4458478c4ef679",
- "runs": 159,
- "bars": 66,
- "newEvents": 1,
+ "trigger": "schedule",
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/52364990541",
+ "ranAt": "2026-12-28T19:07:53Z",
+ "asOf": "2026-12-28T18:30:00Z",
+ "stateSha256": "24402e425048c4958920a6f0b11a18b72e09ba9d9c196f72f53313aa4e7f248b",
+ "runs": 160,
+ "bars": 126,
+ "newEvents": 2,
  "fetchFailures": [],
  "missing": [],
  "rulesets": {
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20261228T121928Z",
- "report": "Paper portfolio as of 2026-12-28 12:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$12,420; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 48 closed trades, 20.8% win / 18.8% breakeven / 60.4% loss, average -0.23R after costs, -11.2R in total; 5 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 169 markets, no prop rules): equity $1,003,138 (+0.31%), 2 open, 7 closed, average -0.56R after costs.\nHis watchlist for 2026-12-27: HYPEUSD, AAVEUSD, ZECUSD (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 5 long-bias and 10 short-bias markets of 37; armed now: XAGUSD (sell stop at 41.67), XAUUSD (sell stop at 3600).\nData gaps this run: download failed for none; not loaded: his account: DUO, his account: MIRA."
+ "runId": "20261228T190753Z",
+ "report": "Paper portfolio as of 2026-12-28 18:30 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$17,268; 0 failed attempts.\nSince the last run: 1 entry, 2 exits. Sell XAUUSD at 3600, stop 3624.18 (1.23 ATR, 0.67% of price), RS 0% | PLTR long: breakeven (gap) at 205.43 (-0.20R on that part) | His account: OKTA long: breakeven at 225.84 (+0.00R on that part)\nRule set so far: 49 closed trades, 20.4% win / 18.4% breakeven / 61.2% loss, average -0.23R after costs, -11.4R in total; 5 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 169 markets, no prop rules): equity $997,742 (-0.23%), 1 open, 8 closed, average -0.50R after costs.\nHis watchlist for 2026-12-28: FROG, OKTA, CRWD (trades used today 0 of 2, this week 0 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 5 long-bias and 10 short-bias markets of 37; armed now: NEARUSD (sell stop at 2.1091), XAGUSD (sell stop at 41.68), SOLUSD (sell stop at 58.44), AMZN (buy stop at 274.79), DOGEUSD (sell stop at 0.04673).\nData gaps this run: download failed for none; not loaded: his account: DUO, his account: MIRA."
 }
