@@ -1,8 +1,8 @@
-Paper portfolio as of 2026-12-28 18:30 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$17,268; 0 failed attempts.
-Since the last run: 1 entry, 2 exits. Sell XAUUSD at 3600, stop 3624.18 (1.23 ATR, 0.67% of price), RS 0% | PLTR long: breakeven (gap) at 205.43 (-0.20R on that part) | His account: OKTA long: breakeven at 225.84 (+0.00R on that part)
+Paper portfolio as of 2026-12-28 22:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$22,224; 0 failed attempts.
+Since the last run: 2 entries, 0 exits. His account: Buy OKTA at 230.73, stop 226.466 (1.49 ATR, 1.85% of price), RS 89%, watchlist #2 | His account: Buy CRWD at 258.26, stop 254.726 (1.18 ATR, 1.37% of price), RS 79%, watchlist #3
 Rule set so far: 49 closed trades, 20.4% win / 18.4% breakeven / 61.2% loss, average -0.23R after costs, -11.4R in total; 5 open.
-His own account (journal settings: $1,000,000 at 0.5% risk, his 169 markets, no prop rules): equity $997,742 (-0.23%), 1 open, 8 closed, average -0.50R after costs.
-His watchlist for 2026-12-28: FROG, OKTA, CRWD (trades used today 0 of 2, this week 0 of 3).
+His own account (journal settings: $1,000,000 at 0.5% risk, his 169 markets, no prop rules): equity $998,991 (-0.10%), 3 open, 8 closed, average -0.50R after costs.
+His watchlist for 2026-12-28: FROG, OKTA, CRWD (trades used today 2 of 2, this week 2 of 3).
 Rule sets this run: prop book public v1; his account data v3.
-Screener: 5 long-bias and 10 short-bias markets of 37; armed now: NEARUSD (sell stop at 2.1091), XAGUSD (sell stop at 41.68), SOLUSD (sell stop at 58.44), AMZN (buy stop at 274.79), DOGEUSD (sell stop at 0.04673).
+Screener: 5 long-bias and 10 short-bias markets of 37; armed now: AMZN (buy stop at 274.295), DOGEUSD (sell stop at 0.04673), BTCUSD (sell stop at 48202.6).
 Data gaps this run: download failed for none; not loaded: his account: DUO, his account: MIRA.
