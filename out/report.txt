@@ -1,4 +1,4 @@
-Paper portfolio as of 2027-01-01 20:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$116,818; 0 failed attempts.
+Paper portfolio as of 2027-01-01 22:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$116,818; 0 failed attempts.
 Since the last run: no entries or exits.
 Rule set so far: 57 closed trades, 21.1% win / 19.3% breakeven / 59.6% loss, average -0.21R after costs, -12.0R in total; 1 open.
 His own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,052,725 (+5.27%), 4 open, 8 closed, average -0.50R after costs.
