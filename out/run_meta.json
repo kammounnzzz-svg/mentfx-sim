@@ -1,24 +1,24 @@
 {
- "startedAt": "2027-01-01T23:43:57Z",
- "finishedAt": "2027-01-01T23:44:40Z",
+ "startedAt": "2027-01-02T06:29:29Z",
+ "finishedAt": "2027-01-02T06:30:10Z",
  "ok": true,
  "exitCode": 0,
  "stage": "simulation done",
  "error": "",
  "trigger": "schedule",
- "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/53218072529",
- "ranAt": "2027-01-01T23:44:38Z",
- "asOf": "2027-01-01T22:00:00Z",
- "stateSha256": "b584d81604c957ea18cf9a00c480f0d8d04aea352172b0d5fb0b027c8be6867a",
- "runs": 184,
- "bars": 16,
- "newEvents": 0,
+ "runUrl": "https://github.com/kammounnzzz-svg/mentfx-sim/actions/runs/53260293414",
+ "ranAt": "2027-01-02T06:30:08Z",
+ "asOf": "2027-01-02T06:00:00Z",
+ "stateSha256": "982eb653396da4fa6c9b1d5da1e884ecae94a37f8eae9e4dbbf59e05e6662582",
+ "runs": 185,
+ "bars": 64,
+ "newEvents": 1,
  "fetchFailures": [],
  "missing": [],
  "rulesets": {
   "prop": "public v1",
   "own": "data v3"
  },
- "runId": "20270101T234438Z",
- "report": "Paper portfolio as of 2027-01-01 22:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$116,818; 0 failed attempts.\nSince the last run: no entries or exits.\nRule set so far: 57 closed trades, 21.1% win / 19.3% breakeven / 59.6% loss, average -0.21R after costs, -12.0R in total; 1 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,052,725 (+5.27%), 4 open, 8 closed, average -0.50R after costs.\nHis watchlist for 2027-01-01: P, CRWD, NET (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 5 long-bias and 15 short-bias markets of 37; armed now: PLTR (buy stop at 211.62), JPM (sell stop at 304.59)."
+ "runId": "20270102T063008Z",
+ "report": "Paper portfolio as of 2027-01-02 06:00 UTC: 0 of 16 accounts funded, 0 in verification; rewards $0, fees $13,820 (refunded $0), net cash -$13,820; floating P&L -$111,473; 0 failed attempts.\nSince the last run: 1 entry, 0 exits. Sell NEARUSD at 2.5185, stop 2.62101 (1.46 ATR, 4.07% of price), RS 7%\nRule set so far: 57 closed trades, 21.1% win / 19.3% breakeven / 59.6% loss, average -0.21R after costs, -12.0R in total; 2 open.\nHis own account (journal settings: $1,000,000 at 0.5% risk, his 171 markets, no prop rules): equity $1,052,725 (+5.27%), 4 open, 8 closed, average -0.50R after costs.\nHis watchlist for 2027-01-01: P, CRWD, NET (trades used today 0 of 2, this week 3 of 3).\nRule sets this run: prop book public v1; his account data v3.\nScreener: 5 long-bias and 15 short-bias markets of 37; armed now: PLTR (buy stop at 211.62), XLMUSD (sell stop at 0.102243), JPM (sell stop at 304.59)."
 }
